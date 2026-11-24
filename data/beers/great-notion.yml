@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://greatnotion.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-11-19'
+retrieved: '2026-11-24'
 beers:
   - slug: alpha
     name: Alpha
@@ -74,6 +74,13 @@ beers:
     hops_as_written: Quantity Decrease quantity for Elite Lager  Elite Lager – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sacramento Ful...
     hops:
       - { hop: hersbrucker, name: Hersbrucker, as_written: Hersbrucker }
+  - slug: jb-dipa
+    name: Juice Box
+    url: https://greatnotion.com/products/jb_dipa
+    abv: 8.2
+    hops_as_written: Quantity Decrease quantity for Juice Box  Juice Box – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sacramento Fulfill...
+    hops:
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
   - slug: laser-wolf
     name: Laser Wolf
     url: https://greatnotion.com/products/laser-wolf
