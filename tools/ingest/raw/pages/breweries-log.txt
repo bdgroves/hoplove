@@ -14,12 +14,12 @@ reubens: 459 beer page(s)
 fremont: 0 beer page(s)
 aslan: 103 beer page(s)
 georgetown: 114 beer page(s)
-stoup: 514 beer page(s)
+stoup: 515 beer page(s)
 bale-breaker: 16 beer page(s)
 structures: 18 beer page(s)
 block-15: 0 beer page(s)
 pelican: 23 beer page(s)
-great-notion: 34 beer page(s)
+great-notion: 29 beer page(s)
 fast-fashion: 0 beer page(s)
 triceratops: 0 beer page(s)
 single-hill: 0 beer page(s)
@@ -35,7 +35,7 @@ matchless: 0 beer page(s)
 barley-browns: 0 beer page(s)
 narrows: 47 beer page(s)
 
-added 8 packages, and audited 9 packages in 2s
+added 8 packages, and audited 9 packages in 3s
 
 3 packages are looking for funding
   run `npm fund` for details
@@ -102,9 +102,9 @@ ok   https://nzhops.co.nz/products/wai-iti -> raw/pages/nzhops.co.nz/products_wa
 ok   https://nzhops.co.nz/products/rakau -> raw/pages/nzhops.co.nz/products_rakau.html (89705 bytes)
 ok   https://nzhops.co.nz/products/moutere™ -> raw/pages/nzhops.co.nz/products_moutere_.html (84190 bytes)
 ok   https://nzhops.co.nz/products/waimea -> raw/pages/nzhops.co.nz/products_waimea.html (92559 bytes)
-ok   https://nzhops.co.nz/products/wakatu-1 -> raw/pages/nzhops.co.nz/products_wakatu-1.html (86677 bytes)
+ok   https://nzhops.co.nz/products/wakatu-1 -> raw/pages/nzhops.co.nz/products_wakatu-1.html (85508 bytes)
 ok   https://nzhops.co.nz/products/kohatu -> raw/pages/nzhops.co.nz/products_kohatu.html (90870 bytes)
-ok   https://nzhops.co.nz/products/taiheke -> raw/pages/nzhops.co.nz/products_taiheke.html (90425 bytes)
+ok   https://nzhops.co.nz/products/taiheke -> raw/pages/nzhops.co.nz/products_taiheke.html (91594 bytes)
 ok   https://nzhops.co.nz/products/pacifica -> raw/pages/nzhops.co.nz/products_pacifica.html (91303 bytes)
 ok   https://nzhops.co.nz/products/pacific-gem -> raw/pages/nzhops.co.nz/products_pacific-gem.html (90514 bytes)
 ok   https://nzhops.co.nz/products/southern-cross -> raw/pages/nzhops.co.nz/products_southern-cross.html (91903 bytes)
@@ -188,17 +188,17 @@ ok   https://www.crosbyhops.com/hops/varieties/wai-iti -> raw/pages/crosbyhops.c
 ok   https://www.crosbyhops.com/hops/varieties/waimea -> raw/pages/crosbyhops.com/hops_varieties_waimea.html (242223 bytes)
 ok   https://www.crosbyhops.com/hops/varieties/willamette -> raw/pages/crosbyhops.com/hops_varieties_willamette.html (242798 bytes)
 ok   https://www.crosbyhops.com/hops/varieties/zappa -> raw/pages/crosbyhops.com/hops_varieties_zappa.html (242344 bytes)
-ok   https://www.fremontbrewing.com/taplist -> raw/pages/fremontbrewing.com/taplist.html (153706 bytes)
-ok   https://yakimavalleyhops.com/products/hbc-630-hops -> raw/pages/yakimavalleyhops.com/products_hbc-630-hops.html (314795 bytes)
-ok   https://yakimavalleyhops.com/products/zumo-hops -> raw/pages/yakimavalleyhops.com/products_zumo-hops.html (316070 bytes)
-ok   https://yakimavalleyhops.com/products/hbc-1134-hops -> raw/pages/yakimavalleyhops.com/products_hbc-1134-hops.html (336618 bytes)
+ok   https://www.fremontbrewing.com/taplist -> raw/pages/fremontbrewing.com/taplist.html (153482 bytes)
+ok   https://yakimavalleyhops.com/products/hbc-630-hops -> raw/pages/yakimavalleyhops.com/products_hbc-630-hops.html (314851 bytes)
+ok   https://yakimavalleyhops.com/products/zumo-hops -> raw/pages/yakimavalleyhops.com/products_zumo-hops.html (316126 bytes)
+ok   https://yakimavalleyhops.com/products/hbc-1134-hops -> raw/pages/yakimavalleyhops.com/products_hbc-1134-hops.html (336693 bytes)
 FAIL https://hopalliance.com/products/peacharine-hops-2025: 404 Client Error: Not Found for url: https://hopalliance.com/products/peacharine-hops-2025
 ok   https://www.johnihaas.com/wp-content/uploads/2022/01/MiniSpecSheets-HBC638.pdf -> raw/pages/johnihaas.com/wp-content_uploads_2022_01_MiniSpecSheets-HBC638.pdf (40057 bytes)
-ok   https://yakimavalleyhops.com/products/hbc-638-hops -> raw/pages/yakimavalleyhops.com/products_hbc-638-hops.html (320494 bytes)
+ok   https://yakimavalleyhops.com/products/hbc-638-hops -> raw/pages/yakimavalleyhops.com/products_hbc-638-hops.html (320550 bytes)
 ok   https://www.johnihaas.com/wp-content/uploads/2020/09/Haas_HopSpecSheets-HBC522_091520.pdf -> raw/pages/johnihaas.com/wp-content_uploads_2020_09_Haas_HopSpecSheets-HBC522_091520.pdf (45198 bytes)
-ok   https://yakimavalleyhops.com/products/medusa-hop-pellets -> raw/pages/yakimavalleyhops.com/products_medusa-hop-pellets.html (316398 bytes)
-ok   https://yakimavalleyhops.com/products/anchovy-hops -> raw/pages/yakimavalleyhops.com/products_anchovy-hops.html (317642 bytes)
-ok   https://patents.google.com/patent/USPP34982 -> raw/pages/patents.google.com/patent_USPP34982.html (74784 bytes)
+ok   https://yakimavalleyhops.com/products/medusa-hop-pellets -> raw/pages/yakimavalleyhops.com/products_medusa-hop-pellets.html (316454 bytes)
+ok   https://yakimavalleyhops.com/products/anchovy-hops -> raw/pages/yakimavalleyhops.com/products_anchovy-hops.html (317698 bytes)
+ok   https://patents.google.com/patent/USPP34982 -> raw/pages/patents.google.com/patent_USPP34982.html (74779 bytes)
 ok   https://charlesfaram.com/hop-oracle/barbe-rouge/ -> raw/pages/charlesfaram.com/hop-oracle_barbe-rouge.html (428342 bytes)
 FAIL https://charlesfaram.com/hop-oracle/barbe-rouge-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/barbe-rouge-hop/
 FAIL https://yakimavalleyhops.com/products/barbe-rouge-hops: 404 Client Error: Not Found for url: https://yakimavalleyhops.com/products/barbe-rouge-hops
@@ -213,13 +213,13 @@ ok   https://charlesfaram.com/hop-oracle/godiva-hop/ -> raw/pages/charlesfaram.c
 FAIL https://yakimavalleyhops.com/products/godiva-hops: 404 Client Error: Not Found for url: https://yakimavalleyhops.com/products/godiva-hops
 ok   https://charlesfaram.com/hop-oracle/harlequin/ -> raw/pages/charlesfaram.com/hop-oracle_harlequin.html (427142 bytes)
 FAIL https://charlesfaram.com/hop-oracle/harlequin-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/harlequin-hop/
-ok   https://yakimavalleyhops.com/products/harlequin-hops -> raw/pages/yakimavalleyhops.com/products_harlequin-hops.html (311410 bytes)
+ok   https://yakimavalleyhops.com/products/harlequin-hops -> raw/pages/yakimavalleyhops.com/products_harlequin-hops.html (311466 bytes)
 FAIL https://charlesfaram.com/hop-oracle/ibuki/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ibuki/
 FAIL https://charlesfaram.com/hop-oracle/ibuki-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ibuki-hop/
 FAIL https://yakimavalleyhops.com/products/ibuki-hops: 404 Client Error: Not Found for url: https://yakimavalleyhops.com/products/ibuki-hops
 ok   https://charlesfaram.com/hop-oracle/jester/ -> raw/pages/charlesfaram.com/hop-oracle_jester.html (427032 bytes)
 FAIL https://charlesfaram.com/hop-oracle/jester-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/jester-hop/
-ok   https://yakimavalleyhops.com/products/jester-hops -> raw/pages/yakimavalleyhops.com/products_jester-hops.html (345572 bytes)
+ok   https://yakimavalleyhops.com/products/jester-hops -> raw/pages/yakimavalleyhops.com/products_jester-hops.html (345628 bytes)
 FAIL https://charlesfaram.com/hop-oracle/mackinac/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/mackinac/
 FAIL https://charlesfaram.com/hop-oracle/mackinac-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/mackinac-hop/
 FAIL https://yakimavalleyhops.com/products/mackinac-hops: 404 Client Error: Not Found for url: https://yakimavalleyhops.com/products/mackinac-hops
@@ -249,23 +249,23 @@ FAIL https://charlesfaram.com/hop-oracle/summer-hop/: 404 Client Error: Not Foun
 FAIL https://yakimavalleyhops.com/products/summer-hops: 404 Client Error: Not Found for url: https://yakimavalleyhops.com/products/summer-hops
 ok   https://charlesfaram.com/hop-oracle/superdelic/ -> raw/pages/charlesfaram.com/hop-oracle_superdelic.html (425723 bytes)
 FAIL https://charlesfaram.com/hop-oracle/superdelic-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/superdelic-hop/
-ok   https://yakimavalleyhops.com/products/superdelic-hops -> raw/pages/yakimavalleyhops.com/products_superdelic-hops.html (332741 bytes)
+ok   https://yakimavalleyhops.com/products/superdelic-hops -> raw/pages/yakimavalleyhops.com/products_superdelic-hops.html (332797 bytes)
 FAIL https://charlesfaram.com/hop-oracle/teamaker/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/teamaker/
 FAIL https://charlesfaram.com/hop-oracle/teamaker-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/teamaker-hop/
 FAIL https://yakimavalleyhops.com/products/teamaker-hops: 404 Client Error: Not Found for url: https://yakimavalleyhops.com/products/teamaker-hops
 FAIL https://charlesfaram.com/hop-oracle/ultra/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ultra/
 FAIL https://charlesfaram.com/hop-oracle/ultra-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ultra-hop/
 FAIL https://yakimavalleyhops.com/products/ultra-hops: 404 Client Error: Not Found for url: https://yakimavalleyhops.com/products/ultra-hops
-ok   https://hopalliance.com/products/mackinac-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_mackinac-mi-hop-pellets-2025.html (347618 bytes)
-ok   https://yakimavalleyhops.com/products/southern-passion-pellet-hops -> raw/pages/yakimavalleyhops.com/products_southern-passion-pellet-hops.html (312610 bytes)
+ok   https://hopalliance.com/products/mackinac-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_mackinac-mi-hop-pellets-2025.html (347343 bytes)
+ok   https://yakimavalleyhops.com/products/southern-passion-pellet-hops -> raw/pages/yakimavalleyhops.com/products_southern-passion-pellet-hops.html (312666 bytes)
 ok   https://charlesfaram.com/uk/hop-oracle/cardinal/ -> raw/pages/charlesfaram.com/uk_hop-oracle_cardinal.html (481427 bytes)
-ok   https://hopalliance.com/products/cardinal-sl-hop-pellets-2024 -> raw/pages/hopalliance.com/products_cardinal-sl-hop-pellets-2024.html (339575 bytes)
+ok   https://hopalliance.com/products/cardinal-sl-hop-pellets-2024 -> raw/pages/hopalliance.com/products_cardinal-sl-hop-pellets-2024.html (339914 bytes)
 ok   https://charlesfaram.com/uk/hop-oracle/archer/ -> raw/pages/charlesfaram.com/uk_hop-oracle_archer.html (483368 bytes)
 ok   https://charlesfaram.com/hop-oracle/bouclier/ -> raw/pages/charlesfaram.com/hop-oracle_bouclier.html (426738 bytes)
 ok   https://charlesfaram.com/uk/hop-oracle/emperor/ -> raw/pages/charlesfaram.com/uk_hop-oracle_emperor.html (481583 bytes)
 ok   https://charlesfaram.com/uk/hop-oracle/epic-hops/ -> raw/pages/charlesfaram.com/uk_hop-oracle_epic-hops.html (480320 bytes)
 ok   https://charlesfaram.com/uk/hop-oracle/ernest/ -> raw/pages/charlesfaram.com/uk_hop-oracle_ernest.html (482304 bytes)
-ok   https://hopalliance.com/products/ernest-hops-2025 -> raw/pages/hopalliance.com/products_ernest-hops-2025.html (347312 bytes)
+ok   https://hopalliance.com/products/ernest-hops-2025 -> raw/pages/hopalliance.com/products_ernest-hops-2025.html (347651 bytes)
 ok   https://charlesfaram.com/hop-oracle/mystic/ -> raw/pages/charlesfaram.com/hop-oracle_mystic.html (427135 bytes)
 ok   https://charlesfaram.com/ca/hop-oracle/opus/ -> raw/pages/charlesfaram.com/ca_hop-oracle_opus.html (418803 bytes)
 ok   https://charlesfaram.com/ca/hop-oracle/pilot/ -> raw/pages/charlesfaram.com/ca_hop-oracle_pilot.html (416861 bytes)
@@ -273,7 +273,7 @@ ok   https://charlesfaram.com/ca/hop-oracle/pioneer/ -> raw/pages/charlesfaram.c
 ok   https://charlesfaram.com/hop-oracle/keyworths-early/ -> raw/pages/charlesfaram.com/hop-oracle_keyworths-early.html (424113 bytes)
 ok   https://charlesfaram.com/hop-oracle/keyworths-mid-season/ -> raw/pages/charlesfaram.com/hop-oracle_keyworths-mid-season.html (425061 bytes)
 ok   https://charlesfaram.com/hop-oracle/most/ -> raw/pages/charlesfaram.com/hop-oracle_most.html (426409 bytes)
-ok   https://yakimavalleyhops.com/products/most-hops -> raw/pages/yakimavalleyhops.com/products_most-hops.html (300137 bytes)
+ok   https://yakimavalleyhops.com/products/most-hops -> raw/pages/yakimavalleyhops.com/products_most-hops.html (300193 bytes)
 ok   https://charlesfaram.com/hop-oracle/junga/ -> raw/pages/charlesfaram.com/hop-oracle_junga.html (426521 bytes)
 ok   https://charlesfaram.com/eu/hop-oracle/pulawski/ -> raw/pages/charlesfaram.com/eu_hop-oracle_pulawski.html (434143 bytes)
 ok   https://charlesfaram.com/hop-oracle/krpan/ -> raw/pages/charlesfaram.com/hop-oracle_krpan.html (424828 bytes)
@@ -282,16 +282,16 @@ ok   https://charlesfaram.com/ca/hop-oracle/styrian-eureka/ -> raw/pages/charles
 ok   https://charlesfaram.com/int/hop-oracle/styrian-kolibri/ -> raw/pages/charlesfaram.com/int_hop-oracle_styrian-kolibri.html (417776 bytes)
 ok   https://charlesfaram.com/hop-oracle/fox/ -> raw/pages/charlesfaram.com/hop-oracle_fox.html (423705 bytes)
 ok   https://charlesfaram.com/hop-oracle/karma-hop-variety/ -> raw/pages/charlesfaram.com/hop-oracle_karma-hop-variety.html (417634 bytes)
-ok   https://hopalliance.com/products/karma-hops-2025 -> raw/pages/hopalliance.com/products_karma-hops-2025.html (354603 bytes)
-ok   https://hopalliance.com/products/bullion-hops-2025 -> raw/pages/hopalliance.com/products_bullion-hops-2025.html (349544 bytes)
-ok   https://hopalliance.com/products/celeste-hops-2025 -> raw/pages/hopalliance.com/products_celeste-hops-2025.html (360418 bytes)
-ok   https://hopalliance.com/products/bergamot-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_bergamot-mi-hop-pellets-2025.html (346705 bytes)
-ok   https://hopalliance.com/products/copper-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_copper-mi-hop-pellets-2025.html (362282 bytes)
-ok   https://hopalliance.com/products/emerald-spire-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_emerald-spire-mi-hop-pellets-2025.html (359561 bytes)
-ok   https://hopalliance.com/products/hydra-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_hydra-mi-hop-pellets-2025.html (347746 bytes)
-ok   https://hopalliance.com/products/paradigm-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_paradigm-mi-hop-pellets-2025.html (359584 bytes)
-ok   https://hopalliance.com/products/erebus-hop-pellets-2025 -> raw/pages/hopalliance.com/products_erebus-hop-pellets-2025.html (349447 bytes)
-ok   https://yakimavalleyhops.com/products/southern-tropic-hops -> raw/pages/yakimavalleyhops.com/products_southern-tropic-hops.html (311103 bytes)
-ok   https://hopalliance.com/products/samsquanch-hop-pellets-exclusive -> raw/pages/hopalliance.com/products_samsquanch-hop-pellets-exclusive.html (352463 bytes)
+ok   https://hopalliance.com/products/karma-hops-2025 -> raw/pages/hopalliance.com/products_karma-hops-2025.html (354942 bytes)
+ok   https://hopalliance.com/products/bullion-hops-2025 -> raw/pages/hopalliance.com/products_bullion-hops-2025.html (349883 bytes)
+ok   https://hopalliance.com/products/celeste-hops-2025 -> raw/pages/hopalliance.com/products_celeste-hops-2025.html (361926 bytes)
+ok   https://hopalliance.com/products/bergamot-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_bergamot-mi-hop-pellets-2025.html (346520 bytes)
+ok   https://hopalliance.com/products/copper-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_copper-mi-hop-pellets-2025.html (362101 bytes)
+ok   https://hopalliance.com/products/emerald-spire-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_emerald-spire-mi-hop-pellets-2025.html (359190 bytes)
+ok   https://hopalliance.com/products/hydra-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_hydra-mi-hop-pellets-2025.html (347561 bytes)
+ok   https://hopalliance.com/products/paradigm-mi-hop-pellets-2025 -> raw/pages/hopalliance.com/products_paradigm-mi-hop-pellets-2025.html (359213 bytes)
+ok   https://hopalliance.com/products/erebus-hop-pellets-2025 -> raw/pages/hopalliance.com/products_erebus-hop-pellets-2025.html (349786 bytes)
+ok   https://yakimavalleyhops.com/products/southern-tropic-hops -> raw/pages/yakimavalleyhops.com/products_southern-tropic-hops.html (311159 bytes)
+ok   https://hopalliance.com/products/samsquanch-hop-pellets-exclusive -> raw/pages/hopalliance.com/products_samsquanch-hop-pellets-exclusive.html (352802 bytes)
 
 182/237 saved

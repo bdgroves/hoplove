@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://cloudburstbrew.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-11-24'
+retrieved: '2026-11-26'
 beers:
   - slug: the-white-lotus-theme-song
     name: (The White Lotus Theme Song)
@@ -3345,6 +3345,15 @@ beers:
     hops_as_written: ' wetwired Wet Hop IPA | 6.66% ABV | 69 IBU SURPRISE! Did we just save the best for last? That’s for you to decide, you alien loving wet hop weirdos. This year’s batch utilizes a simple malt bill – 2 Row and Pils – before we loaded it up with 28#/bbl of FRESH WET GREEN MOSAIC from Perrault Farm. So yeah, we just have one question for you: ARE YOU AFRAID OF THE WET? '
     hops:
       - { hop: mosaic, name: Mosaic, farm: Perrault Farm, as_written: MOSAIC }
+  - slug: whatever-you-want
+    name: Whatever You Want
+    url: https://www.cloudburstbrew.com/beer/whatever-you-want/
+    abv: 6.3
+    hops_as_written: ' Whatever You Want IPA | 6.3% ABV | 59 IBU Ohhhh snap Thanksgiving is THIS Thursday! If you’ve got plans to see friends and/or family, you know the drill…”Hi, what can I bring?” And if you’re late to the question, or your friends/family are super chill, that response is usually “Bring whatever you want!” which is exactly why we named our beer that. NOW, you can literally bring Whatever You Want...'
+    hops:
+      - { hop: simcoe, name: Simcoe, as_written: Simcoe }
+      - { hop: cashmere, name: Cashmere, as_written: Cashmere }
+      - { hop: columbus, name: Columbus, form: Cryo, as_written: Columbus }
   - slug: whichever-you-prefer-ipa
     name: Whichever You Prefer IPA
     url: https://www.cloudburstbrew.com/beer/whichever-you-prefer-ipa/
