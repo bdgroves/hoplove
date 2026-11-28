@@ -1,5 +1,13 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1618278685
+    date: '2026-11-28'
+    beer: Bentayga
+    brewery: Orchestrated Minds Brewing
+    venue: Orchestrated Minds Brewing
+    comment: This is a real quality NEIPA!  Highly recommended.  Great nano brewery.  Check it out!!  🔥🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_11_28/29d773351b16311d0017c9d14f702fa1_c_1618278685_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1618278685
   - id: 1616161869
     date: '2026-11-19'
     beer: Fortress Imperial Hazy IPA
