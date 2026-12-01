@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://greatnotion.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-11-26'
+retrieved: '2026-12-01'
 beers:
   - slug: alpha
     name: Alpha
@@ -86,6 +86,13 @@ beers:
     url: https://greatnotion.com/products/laser-wolf
     abv: 7.0
     hops_as_written: Quantity Decrease quantity for Laser Wolf  Laser Wolf – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sacramento Fulfi...
+    hops:
+      - { hop: citra, name: Citra, as_written: Citra }
+  - slug: mango-coconut-mochi-fruit-in-the-can
+    name: Mango Coconut Mochi Fruit in the Can
+    url: https://greatnotion.com/products/mango-coconut-mochi-fruit-in-the-can
+    abv: 5.2
+    hops_as_written: Quantity Decrease quantity for Mango Coconut Mochi Fruit in the Can  Mango Coconut Mochi Fruit in the Can – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washi...
     hops:
       - { hop: citra, name: Citra, as_written: Citra }
   - slug: northleft-1

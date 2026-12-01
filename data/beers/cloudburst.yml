@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://cloudburstbrew.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-11-26'
+retrieved: '2026-12-01'
 beers:
   - slug: the-white-lotus-theme-song
     name: (The White Lotus Theme Song)
@@ -1113,6 +1113,14 @@ beers:
       - { hop: idaho-7, name: Idaho 7, as_written: Idaho 7 }
       - { hop: centennial, name: Centennial, as_written: Centennial }
       - { hop: cascade, name: Cascade, form: Cryo, as_written: Cascade }
+  - slug: good-hard-look
+    name: Good Hard Look
+    url: https://www.cloudburstbrew.com/beer/good-hard-look/
+    abv: 6.7
+    hops_as_written: ' Good Hard Look DDH West Coast IPA | 6.7% ABV | 67 IBU If you know us, like REALLY know us – you know we LOVE everything about Chinook hops. And, that one of our favorite “regular” IPAs we make every so often is called “Take A Look” (it’s all chinook). And that got us thinking – why not load up a West Coast IPA recipe with only Chinook? I.e. “Take a look, it’s alllll Chinook but West Coast for-...'
+    hops:
+      - { hop: chinook, name: Chinook, as_written: Chinook }
+      - { hop: chinook, name: Chinook, form: Cryo, as_written: Chinook }
   - slug: good-luck-babe
     name: Good Luck Babe
     url: https://www.cloudburstbrew.com/beer/good-luck-babe/

@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://www.laddandlassbrewing.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-11-26'
+retrieved: '2026-12-01'
 beers:
   - slug: cloud-sipper
     name: Cloud Sipper
@@ -96,6 +96,15 @@ beers:
     hops_as_written: Sterling
     hops:
       - { hop: sterling, name: Sterling, as_written: Sterling }
+  - slug: olympic-peaks
+    name: Olympic Peaks
+    url: https://www.laddandlassbrewing.com/
+    abv: 6.6
+    hops_as_written: Centennial, Crosby Estate Comet, Cascade
+    hops:
+      - { hop: centennial, name: Centennial, as_written: Centennial }
+      - { hop: comet, name: Comet, farm: Crosby Hop Farm, as_written: Crosby Estate Comet }
+      - { hop: cascade, name: Cascade, as_written: Cascade }
   - slug: raspberry-revelry
     name: Raspberry Revelry
     url: https://www.laddandlassbrewing.com/

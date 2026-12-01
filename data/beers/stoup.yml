@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://www.stoupbrewing.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-11-26'
+retrieved: '2026-12-01'
 beers:
   - slug: you-should-smile-more-ipa
     name: (You Should) Smile More IPA
@@ -67,6 +67,16 @@ beers:
     hops_as_written: "[Retired] 586 in the 206 IPA ABV: 6.00 IBU: 0.00 SRM: 0.00 Categories: Hop Driven, IPA An IPA collaboration with our neighbors at Reuben's Brews and our friends from Yakima Chief Hops featuring HBC 586, a brand new experimental hop grown in the Yakima Valley by YCH."
     hops:
       - { hop: krush, name: Krush, as_written: HBC 586 }
+  - slug: series-of-tubes-dipa
+    name: A Series of Tubes DIPA
+    url: https://www.stoupbrewing.com/beer/series-of-tubes-dipa-8318.html
+    abv: 7.8
+    hops_as_written: "A Series of Tubes DIPA Collab w/Single Hill Commons ABV: 7.80 IBU: 3.00 SRM: 78.00 Categories: IPA, Hop Driven This collab with our friends at Single Hill Commons is inspired by a certain Senator's infamous Internet analogy. Packed with Mosaic Cryo, Citra Cryo, Citra Incognito, Citra Prysma and Nelson Cryo, delivering waves of citrus, tropical fruit and a punch of New Zealand dank because \"the ..."
+    hops:
+      - { hop: mosaic, name: Mosaic, form: Cryo, as_written: Mosaic }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, form: Cryo, as_written: Nelson }
   - slug: american-pale-ale
     name: Afternoon Delight
     url: https://www.stoupbrewing.com/beer/american-pale-ale-12.html
@@ -121,6 +131,13 @@ beers:
       - { hop: riwaka, name: Riwaka, as_written: Riwaka }
       - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }
       - { hop: rakau, name: Rakau, as_written: Rakau }
+  - slug: arm-candy-hazy-ipa
+    name: Arm Candy Hazy IPA
+    url: https://www.stoupbrewing.com/beer/arm-candy-hazy-ipa-8697.html
+    abv: 6.7
+    hops_as_written: "Arm Candy Hazy IPA ABV: 6.70 IBU: 45.00 SRM: 2.00 Categories: Hazy, IPA, Hop Driven Do you want something to add to your wardrobe that will make you seem cooler than you've ever felt? Grab this passionfruit and pink HI-CHEW forward hazy and watch the crowds swoon. Australian Ella and New Zealand Rhapzody hops are the key to this arm candy of a beer."
+    hops:
+      - { hop: ella, name: Ella, as_written: Ella }
   - slug: azacca-pale
     name: Azacca Pale
     url: https://www.stoupbrewing.com/beer/azacca-pale-57.html

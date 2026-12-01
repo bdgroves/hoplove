@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://georgetownbeer.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-11-26'
+retrieved: '2026-12-01'
 beers:
   - slug: 0-69
     name: 0-69
@@ -924,6 +924,16 @@ beers:
       - { hop: simcoe, name: Simcoe, as_written: Simcoe }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+  - slug: emmanuel
+    name: Emmanuel
+    url: https://georgetownbeer.com/products/emmanuel
+    abv: 6.8
+    hops_as_written: Columbus, Simcoe, Cryo Cascade, Mosaic Spectrum, Mosaic
+    hops:
+      - { hop: columbus, name: Columbus, as_written: Columbus }
+      - { hop: simcoe, name: Simcoe, as_written: Simcoe }
+      - { hop: cascade, name: Cascade, form: Cryo, as_written: Cascade }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
   - slug: gelassenheit
     name: Gelassenheit
     url: https://georgetownbeer.com/products/gelassenheit
