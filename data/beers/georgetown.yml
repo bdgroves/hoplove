@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://georgetownbeer.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-01'
+retrieved: '2026-12-04'
 beers:
   - slug: 0-69
     name: 0-69
@@ -1101,3 +1101,10 @@ beers:
       - { hop: strata, name: Strata, as_written: Strata }
       - { hop: cascade, name: Cascade, as_written: Cascade }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+  - slug: wild-bines
+    name: Wild Bines
+    url: https://georgetownbeer.com/products/wild-bines
+    abv: 6.9
+    hops_as_written: Citra, Experimental hop from Loza Farms
+    hops:
+      - { hop: citra, name: Citra, as_written: Citra }
