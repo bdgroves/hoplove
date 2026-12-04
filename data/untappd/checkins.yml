@@ -1,5 +1,13 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1619101649
+    date: '2026-12-03'
+    beer: Bière Blonde Exotique
+    brewery: BenZel
+    venue: Hôtel Fort Savane
+    comment: Hot day on the French island of Martinique 🇲🇶
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_03/e98d29421b39c2288b9933654adf6d7e_c_1619101649_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1619101649
   - id: 1618278685
     date: '2026-11-28'
     beer: Bentayga
