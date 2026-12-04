@@ -1,5 +1,13 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1619270037
+    date: '2026-12-04'
+    beer: Banks Caribbean Lager
+    brewery: Banks (Barbados) Breweries
+    venue: Coconuts
+    comment: Refreshing on a hot day,  we have both a since 1955 & 1956 one …Barbados!
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_04/6cc6bf3bb550b99aeacf64d5ad6bc5c0_c_1619270037_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1619270037
   - id: 1619101649
     date: '2026-12-03'
     beer: Bière Blonde Exotique
