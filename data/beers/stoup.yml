@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://www.stoupbrewing.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-04'
+retrieved: '2026-12-08'
 beers:
   - slug: you-should-smile-more-ipa
     name: (You Should) Smile More IPA
@@ -612,6 +612,16 @@ beers:
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: citra, name: Citra, as_written: Citra }
+  - slug: damnit-donut-ipa
+    name: Damnit Donut! IPA
+    url: https://www.stoupbrewing.com/beer/damnit-donut-ipa-8705.html
+    abv: 6.6
+    hops_as_written: 'Damnit Donut! IPA ABV: 6.60 IBU: 65.00 SRM: 3.00 Categories: IPA, Hop Driven Calling all cool cats & crawlers, this new IPA is sure to give you a +5 to deliciousness. It may not be a Dirty Shirley cocktail, but even Princess Donut agrees the flavor of this beer will hit you like a magic missile. With 3 (!) different types of Mosaic, along with Strata, Thora, and Nelson Cryo- "Damnit Donut!" has...'
+    hops:
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: thora, name: Thora, as_written: Thora }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, form: Cryo, as_written: Nelson }
   - slug: day-trip-ipa
     name: Day Trip IPA
     url: https://www.stoupbrewing.com/beer/day-trip-ipa-177.html

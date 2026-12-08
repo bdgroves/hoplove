@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://fortgeorgebrewery.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-04'
+retrieved: '2026-12-08'
 beers:
   - slug: 3-way-ipa-hazy-double-2026
     name: 3-Way IPA Hazy Double (2026)
@@ -163,6 +163,13 @@ beers:
       - { hop: ekuanot, name: Ekuanot, as_written: Ekuanot }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: simcoe, name: Simcoe, as_written: Simcoe }
+  - slug: fir-loathing-winter-ale
+    name: Fir & Loathing Winter Ale
+    url: https://fortgeorgebrewery.com/beer/fir-loathing-winter-ale/
+    abv: 7.0
+    hops_as_written: Chinook
+    hops:
+      - { hop: chinook, name: Chinook, as_written: Chinook }
   - slug: fresh-hop-mirrored-realities
     name: Fresh Hop Mirrored Realities
     url: https://fortgeorgebrewery.com/beer/fresh-hop-mirrored-realities/
@@ -309,6 +316,18 @@ beers:
       - { hop: citra, name: Citra, form: DynaBoost, as_written: Citra Dynaboost }
       - { hop: citra, name: Citra, form: CO2 extract, as_written: Citra CO2 Extract }
       - { hop: simcoe, name: Simcoe, form: Cryo, as_written: Simcoe Cryo }
+  - slug: pizza-pals-2026
+    name: Pizza Pals 2026
+    url: https://fortgeorgebrewery.com/beer/pizza-pals-2026/
+    abv: 7.0
+    hops_as_written: Citra, Thora, Citra Cryo, Chinook, Cashmere, Citra CO2 Extract
+    hops:
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: thora, name: Thora, as_written: Thora }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra Cryo }
+      - { hop: chinook, name: Chinook, as_written: Chinook }
+      - { hop: cashmere, name: Cashmere, as_written: Cashmere }
+      - { hop: citra, name: Citra, form: CO2 extract, as_written: Citra CO2 Extract }
   - slug: short-sands
     name: Short Sands
     url: https://fortgeorgebrewery.com/beer/short-sands/

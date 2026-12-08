@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://cloudburstbrew.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-04'
+retrieved: '2026-12-08'
 beers:
   - slug: the-white-lotus-theme-song
     name: (The White Lotus Theme Song)
@@ -2215,6 +2215,15 @@ beers:
       - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson }
       - { hop: strata, name: Strata, as_written: Strata }
       - { hop: simcoe, name: Simcoe, as_written: Simcoe }
+  - slug: really-big-kiwi
+    name: Really Big Kiwi
+    url: https://www.cloudburstbrew.com/beer/really-big-kiwi/
+    abv: 8.1
+    hops_as_written: ' Really Big Kiwi TDH NZ West Coast DIPA | 8.1% ABV | 70 IBU It’s about time we blew out a DIPA chokka full of NECTARON and NELSON and RIWAKA with some CRYO too and also HOP KIEF. Why? Because the Seattle weather is getting darker and wetter and colder – and you deserve some tropical, Southern Hemisphere early Summer vibes. This butty is loaded with heaps of Kiwi hops – sending notes of passionf...'
+    hops:
+      - { hop: nectaron, name: Nectaron, as_written: NECTARON }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: NELSON }
+      - { hop: riwaka, name: Riwaka, as_written: RIWAKA }
   - slug: rear-wheel-drive
     name: Rear Wheel Drive
     url: https://www.cloudburstbrew.com/beer/rear-wheel-drive/
