@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://cloudburstbrew.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-08'
+retrieved: '2026-12-11'
 beers:
   - slug: the-white-lotus-theme-song
     name: (The White Lotus Theme Song)
@@ -696,6 +696,15 @@ beers:
       - { hop: most, name: Most, as_written: most }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: citra, name: Citra, as_written: Citra }
+  - slug: dont-expect-too-much
+    name: Don’t Expect Too Much
+    url: https://www.cloudburstbrew.com/beer/dont-expect-too-much/
+    abv: 6.5
+    hops_as_written: ' Don’t Expect Too Much IPA | 6.5% ABV | 53 IBU This beer was designed for Bret and Jermaine…ok fine, Murray too. It’s basically a band meeting, but with hops. The star of the band? Well, there’s no debate here – it’s Superdelic, aka NZ102, aka boogie boogie aww yeah. There’s also some Citra and Azacca in this – you can call it a friend agenda…an afrienda. And they’re all present. It’s like a fr...'
+    hops:
+      - { hop: superdelic, name: Superdelic, as_written: Superdelic }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: azacca, name: Azacca, as_written: Azacca }
   - slug: dorty-work
     name: Dorty Work
     url: https://www.cloudburstbrew.com/beer/dorty-work/
