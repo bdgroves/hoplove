@@ -1,5 +1,21 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1620599112
+    date: '2026-12-10'
+    beer: Fresh
+    brewery: Civil Society Brewing
+    venue: Old Town Tavern
+    comment: Love it!! 💯🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_10/6f5649034288e08e15bb59f49dbd4868_c_1620599112_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1620599112
+  - id: 1620593802
+    date: '2026-12-10'
+    beer: Graphic
+    brewery: Gulf Stream Brewing Company
+    venue: Old Town Tavern
+    comment: Chilling in Key West with a breakfast beer. 💯🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_10/71fb8edfdc8f800821c34f2e8bc953e6_c_1620593802_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1620593802
   - id: 1619270037
     date: '2026-12-04'
     beer: Banks Caribbean Lager
