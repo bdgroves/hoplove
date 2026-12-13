@@ -1,5 +1,13 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1621437078
+    date: '2026-12-13'
+    beer: Spruce Tip IPA
+    brewery: Parkside Brewery
+    venue: Fairmont Pacific Rim
+    comment: Solid choice!! 💯🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_13/3fc778569c88643f545668a5679f3066_c_1621437078_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1621437078
   - id: 1620599112
     date: '2026-12-10'
     beer: Fresh
