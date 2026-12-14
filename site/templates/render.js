@@ -72,11 +72,11 @@ export function shell({ title, description, body, base = '', bodyClass = '', act
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HopLove">
-<meta property="og:image" content="https://brooksgroves.com/hoplove/assets/og.png">
+<meta property="og:image" content="https://brooksgroves.com/hoplove/assets/og-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://brooksgroves.com/hoplove/assets/og.png">
+<meta name="twitter:image" content="https://brooksgroves.com/hoplove/assets/og-2.jpg">
 ${head}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS}" rel="stylesheet">
