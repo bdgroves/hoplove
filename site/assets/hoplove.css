@@ -335,6 +335,7 @@ h1, h2, h3 {
   font-variation-settings: "wdth" 80;
   letter-spacing: -0.04em;
 }
+.sheet-head h1 .h1-kind { font-size: 0.38em; letter-spacing: 0; color: var(--stone); font-weight: 400; }
 .sheet-head .standfirst { margin: 0.9rem 0 1.4rem; max-width: 54ch; font-size: 1.05rem; }
 
 .idents {

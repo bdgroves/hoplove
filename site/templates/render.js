@@ -60,7 +60,7 @@ export const appBar = (base, active) => `<nav class="appbar" aria-label="HopLove
   </div>
 </nav>`;
 
-export function shell({ title, description, body, base = '', bodyClass = '', active = '' }) {
+export function shell({ title, description, body, base = '', bodyClass = '', active = '', head = '' }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -77,7 +77,7 @@ export function shell({ title, description, body, base = '', bodyClass = '', act
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://brooksgroves.com/hoplove/assets/og.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+${head}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS}" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="${base}assets/hoplove-mark.svg">
@@ -335,7 +335,7 @@ export function renderHop({ hop, similar, taxonomy, sources, meta, acreageYears,
 
 <main id="main" class="wrap sheet">
   <div class="sheet-head">
-    <h1>${esc(hop.name)}</h1>
+    <h1>${esc(hop.name)} <span class="h1-kind">hops</span></h1>
     ${hop.aroma?.summary ? `<p class="standfirst">${esc(hop.aroma.summary)}</p>` : ''}
     <div class="idents">
       <div class="purpose" data-purpose="${hop.purpose}"><b>${hop.purpose === 'dual' ? 'Dual purpose' : cap(hop.purpose)}</b></div>
@@ -388,11 +388,21 @@ ${footer(base, meta)}`;
     return meta.names[slug] ? `<a href="${base}hops/${slug}/">${name}</a>` : name;
   }
 
-  const snippet = hopSnippet(hop, taxonomy, country);
+  const snippet = hopSnippet(hop, taxonomy, country, similar);
+  // Breadcrumbs for search results: HopLove > All hops > this hop.
+  const crumbs = {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'HopLove', item: 'https://brooksgroves.com/hoplove/' },
+      { '@type': 'ListItem', position: 2, name: 'All hops', item: 'https://brooksgroves.com/hoplove/hops/' },
+      { '@type': 'ListItem', position: 3, name: `${hop.name} hops`, item: `https://brooksgroves.com/hoplove/hops/${hop.slug}/` },
+    ],
+  };
   return shell({
     title: snippet.title,
     active: 'hops',
     description: snippet.description,
+    head: `<script type="application/ld+json">${JSON.stringify(crumbs).replace(/</g, '\\u003c')}</script>\n`,
     body,
     base,
   });
@@ -407,7 +417,7 @@ ${footer(base, meta)}`;
  *  where it's grown (USDA acreage when we have it), what it smells like, the
  *  alpha range, and how many beers here use it. Built from whole phrases and
  *  trimmed by dropping phrases, never mid-word, to stay inside ~160 chars. */
-export function hopSnippet(hop, taxonomy, country) {
+export function hopSnippet(hop, taxonomy, country, similar = []) {
   const MAX = 160;
   const title = `${hop.name} hops: origin, flavor and substitutes | HopLove`;
 
@@ -436,20 +446,24 @@ export function hopSnippet(hop, taxonomy, country) {
     ? (a.low === a.high ? `${fmt(a.low)}% alpha.` : `${fmt(a.low)}–${fmt(a.high)}% alpha.`)
     : '';
 
-  const n = (hop.beers ?? []).length;
-  const tails = [
-    n ? `Substitutes, oils and ${n.toLocaleString('en-US')} beer${n === 1 ? '' : 's'} that use it.` : 'Substitutes and oil breakdown.',
-    'Substitutes and oils.',
-  ];
+  // Dec 2026: Search Console showed "substitute for citra hops", "citra vs
+  // mosaic" and the like, so the closest swap is named outright.
+  // Only a confident swap goes in the snippet: a curated one, or a close
+  // match on the numbers (score 0.65+). Otherwise the page still lists them.
+  const top = similar?.[0];
+  const sure = top?.name && (top.curated || top.score >= 0.65);
+  const swap = sure ? `Swap it for ${top.name}.` : '';
 
-  // Most important first; drop from the end until it fits.
-  for (const tail of tails) {
-    const parts = [head, smell, alpha, tail].filter(Boolean);
-    while (parts.length > 1 && parts.join(' ').length > MAX) parts.splice(parts.length - 2, 1);
-    const text = parts.join(' ');
-    if (text.length <= MAX) return { title, description: text };
+  const n = (hop.beers ?? []).length;
+  const what = sure ? 'Oils' : 'Substitutes, oils';
+  const tail = n ? `${what} and ${n.toLocaleString('en-US')} beer${n === 1 ? '' : 's'} that use it.` : (sure ? 'Oils and brewing values.' : 'Substitutes and oils.');
+
+  // In order of importance; add each piece only while it still fits.
+  let text = head;
+  for (const part of [smell, alpha, swap, tail]) {
+    if (part && `${text} ${part}`.length <= MAX) text = `${text} ${part}`;
   }
-  return { title, description: head.length <= MAX ? head : `${hop.name} hops: origin, flavor and substitutes.` };
+  return { title, description: text.length <= MAX ? text : `${hop.name} hops: origin, flavor and substitutes.` };
 }
 
 function analyticsBlock(hop, sources) {
