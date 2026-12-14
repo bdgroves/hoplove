@@ -181,7 +181,7 @@ if (breweries.length) {
   write(out('beers/index.html'), renderBeers({ breweries, bySlug, meta, recent }));
   write(out('fresh-hop/index.html'), renderFreshHop({ breweries, bySlug, meta }));
   for (const b of breweries) {
-    for (const beer of b.beers) {
+    for (const beer of [...b.beers, ...(b.retired ?? [])]) {
       const path = `beers/${b.brewery.slug}/${beer.slug}/`;
       beerPaths.push(path);
       write(out(`${path}index.html`), renderBeer({ brewery: b.brewery, beer, bySlug, taxonomy, meta, smells }));

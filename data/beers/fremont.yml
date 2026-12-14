@@ -7,6 +7,23 @@ brewery:
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
 retrieved: '2026-11-24'
 beers:
+  - slug: cowiche-canyon
+    name: Cowiche Canyon
+    url: https://www.fremontbrewing.com/
+    hops_as_written: Fresh organic Simcoe, Citra
+    hops:
+      - { hop: null, name: organic Simcoe, fresh: true, as_written: Fresh organic Simcoe }
+      - { hop: citra, name: Citra, as_written: Citra }
+    retired: true
+    last_seen: '2026-10-19'
+  - slug: field-to-ferment
+    name: Field to Ferment
+    url: https://www.fremontbrewing.com/
+    hops_as_written: Fresh Centennial
+    hops:
+      - { hop: centennial, name: Centennial, fresh: true, as_written: Fresh Centennial }
+    retired: true
+    last_seen: '2026-11-16'
   - slug: fresh-hop-lager
     name: Fresh Hop Lager
     url: https://www.fremontbrewing.com/
@@ -25,3 +42,19 @@ beers:
     hops_as_written: Fresh Krush
     hops:
       - { hop: krush, name: Krush, fresh: true, as_written: Fresh Krush }
+  - slug: juice-box-hero
+    name: Juice Box Hero
+    url: https://www.fremontbrewing.com/
+    hops_as_written: Fresh Dolcita
+    hops:
+      - { hop: dolcita, name: Dolcita, fresh: true, as_written: Fresh Dolcita }
+    retired: true
+    last_seen: '2026-10-08'
+  - slug: kulshan-brewing-headfull-of-fresh-hops
+    name: Kulshan Brewing Headfull of Fresh Hops
+    url: https://www.fremontbrewing.com/
+    hops_as_written: Fresh Krush
+    hops:
+      - { hop: krush, name: Krush, fresh: true, as_written: Fresh Krush }
+    retired: true
+    last_seen: '2026-10-08'

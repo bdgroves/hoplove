@@ -864,12 +864,48 @@ def source_url(path: Path, brewery: dict | None = None) -> str:
     return f"https://{host}/" + path.stem.replace("_", "/") + "/"
 
 
+def retired_from_last_run(slug: str, now: set) -> list:
+    """Beers in the last file that the brewery no longer lists. They stay,
+    marked retired with the last day they were seen, so their pages keep
+    their addresses (and their search traffic). A beer that comes back is
+    simply live again: the fresh copy wins, since it is in `now`."""
+    path = OUT / f"{slug}.yml"
+    if not path.exists():
+        return []
+    old = YAML(typ="safe").load(path.read_text(encoding="utf-8")) or {}
+    kept = []
+    for b in old.get("beers") or []:
+        if b.get("slug") in now:
+            continue
+        b = dict(b)
+        if not b.get("retired"):
+            b["retired"] = True
+            b["last_seen"] = str(old.get("retrieved") or time.strftime("%Y-%m-%d", time.gmtime()))
+        kept.append(b)
+    return kept
+
+
+def flowed(beer: dict) -> CommentedMap:
+    """A beer read back from a file (plain dicts) in the same shape a fresh
+    one is written: each hop on one line, { hop: ..., name: ... }."""
+    if isinstance(beer, CommentedMap):
+        return beer
+    out = CommentedMap(beer)
+    hops = CommentedSeq()
+    for item in beer.get("hops") or []:
+        node = CommentedMap(item)
+        node.fa.set_flow_style()
+        hops.append(node)
+    out["hops"] = hops
+    return out
+
+
 def write(brewery: dict, beers: list) -> None:
     doc = CommentedMap()
     doc["brewery"] = CommentedMap((k, v) for k, v in brewery.items() if k != "pages")
     doc["generated_by"] = "tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand"
     doc["retrieved"] = time.strftime("%Y-%m-%d", time.gmtime())
-    doc["beers"] = CommentedSeq(sorted(beers, key=lambda b: b["name"].lower()))
+    doc["beers"] = CommentedSeq(sorted((flowed(b) for b in beers), key=lambda b: b["name"].lower()))
     out = YAML()
     out.width = 4096
     out.indent(mapping=2, sequence=4, offset=2)
@@ -919,6 +955,7 @@ def main() -> int:
             print(f"{brewery['slug']}: no beers with hop lists in {len(pages)} saved page(s)")
             continue
         meta = {k: brewery[k] for k in ("slug", "name", "city", "state", "url")}
+        beers += retired_from_last_run(brewery["slug"], {b["slug"] for b in beers})
         write(meta, beers)
         unlinked = sorted({h["name"] for b in beers for h in b["hops"] if not h["hop"]})
         print(f"wrote data/beers/{brewery['slug']}.yml: {len(beers)} of {len(pages)} pages list their hops")

@@ -7,6 +7,35 @@ brewery:
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
 retrieved: '2026-12-11'
 beers:
+  - slug: ish-fresh-hop-el-dorado-hazy-ipa
+    name: (ish) Fresh Hop El Dorado Hazy IPA
+    url: https://www.laddandlassbrewing.com/
+    abv: 6.8
+    hops_as_written: Fresh El Dorado from CLS Farms
+    hops:
+      - { hop: el-dorado, name: El Dorado, fresh: true, farm: CLS Farms, as_written: Fresh El Dorado from CLS Farms }
+    retired: true
+    last_seen: '2026-10-19'
+  - slug: ish-fresh-hop-pale-ale
+    name: (ish) Fresh Hop Pale Ale
+    url: https://www.laddandlassbrewing.com/
+    abv: 5.5
+    hops_as_written: Fresh Chinook from Roy Farms
+    hops:
+      - { hop: chinook, name: Chinook, fresh: true, farm: Roy Farms, as_written: Fresh Chinook from Roy Farms }
+    retired: true
+    last_seen: '2026-10-08'
+  - slug: cloud-sipper
+    name: Cloud Sipper
+    url: https://www.laddandlassbrewing.com/
+    abv: 6.4
+    hops_as_written: Cryo Citra, Strata, Comet
+    hops:
+      - { hop: citra, name: Citra, form: Cryo, as_written: Cryo Citra }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: comet, name: Comet, as_written: Comet }
+    retired: true
+    last_seen: '2026-12-01'
   - slug: crunchy-boi
     name: Crunchy Boi
     url: https://www.laddandlassbrewing.com/
@@ -25,6 +54,17 @@ beers:
       - { hop: citra, name: Citra, as_written: Citra }
       - { hop: mosaic, name: Mosaic, form: Cryo, as_written: Cryo Mosaic }
       - { hop: simcoe, name: Simcoe, form: Cryo, as_written: Cryo Simcoe }
+  - slug: fresh-hop-chinook
+    name: Fresh Hop Chinook
+    url: https://www.laddandlassbrewing.com/
+    abv: 5.5
+    hops_as_written: Fresh Chinook, Cryo Citra &Cryo Columbus
+    hops:
+      - { hop: chinook, name: Chinook, fresh: true, as_written: Fresh Chinook }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Cryo Citra }
+      - { hop: columbus, name: Columbus, form: Cryo, as_written: Cryo Columbus }
+    retired: true
+    last_seen: '2026-11-05'
   - slug: fresh-hop-cloud-sipper
     name: Fresh Hop Cloud Sipper
     url: https://www.laddandlassbrewing.com/
@@ -49,6 +89,18 @@ beers:
     hops:
       - { hop: citra, name: Citra, fresh: true, farm: Westwood Farms, as_written: Fresh Citra from Westwood Farms }
       - { hop: simcoe, name: Simcoe, product: Cryo Fresh, fresh: true, as_written: Simcoe Cryo Fresh }
+  - slug: fresh-hop-krush
+    name: Fresh Hop Krush
+    url: https://www.laddandlassbrewing.com/
+    abv: 6.8
+    hops_as_written: Fresh Krush, Cryo Krush, Cryo Citra, Nectaron
+    hops:
+      - { hop: krush, name: Krush, fresh: true, as_written: Fresh Krush }
+      - { hop: krush, name: Krush, form: Cryo, as_written: Cryo Krush }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Cryo Citra }
+      - { hop: nectaron, name: Nectaron, as_written: Nectaron }
+    retired: true
+    last_seen: '2026-11-12'
   - slug: fresh-hop-krush-hazy-ipa
     name: Fresh Hop Krush Hazy IPA
     url: https://www.laddandlassbrewing.com/
@@ -96,6 +148,20 @@ beers:
       - { hop: centennial, name: Centennial, as_written: Centennial }
       - { hop: comet, name: Comet, farm: Crosby Hop Farm, as_written: Crosby Estate Comet }
       - { hop: cascade, name: Cascade, as_written: Cascade }
+  - slug: parliament-of-owls
+    name: Parliament of Owls
+    url: https://www.laddandlassbrewing.com/
+    abv: 6.7
+    hops_as_written: Centennial, Citra, Cryo Citra, Cryo Simcoe, Mosaic, Cryo Columbus
+    hops:
+      - { hop: centennial, name: Centennial, as_written: Centennial }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Cryo Citra }
+      - { hop: simcoe, name: Simcoe, form: Cryo, as_written: Cryo Simcoe }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: columbus, name: Columbus, form: Cryo, as_written: Cryo Columbus }
+    retired: true
+    last_seen: '2026-11-09'
   - slug: raspberry-revelry
     name: Raspberry Revelry
     url: https://www.laddandlassbrewing.com/
@@ -125,6 +191,25 @@ beers:
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: citra, name: Citra, form: Cryo, as_written: Cryo Citra }
+  - slug: trampled-by-koalas
+    name: Trampled by Koalas
+    url: https://www.laddandlassbrewing.com/
+    abv: 5.1
+    hops_as_written: Nelson Sauvin, Citra
+    hops:
+      - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }
+      - { hop: citra, name: Citra, as_written: Citra }
+    retired: true
+    last_seen: '2026-10-08'
+  - slug: your-shout-bruv
+    name: Your Shout, Bruv
+    url: https://www.laddandlassbrewing.com/
+    abv: 4.2
+    hops_as_written: Sterling
+    hops:
+      - { hop: sterling, name: Sterling, as_written: Sterling }
+    retired: true
+    last_seen: '2026-10-15'
   - slug: zoospaloos
     name: Zoospaloos
     url: https://www.laddandlassbrewing.com/

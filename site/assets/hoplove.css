@@ -699,6 +699,7 @@ table.forms tr.form-note td {
 .hc-oil-note { font-size: 0.78rem; color: var(--ink-faint); }
 .hc-grown { margin: 0; font-size: 0.8rem; color: var(--ink-soft); border-top: 1px dotted var(--wire); padding-top: 0.45rem; }
 .fresh-note { border-left-color: var(--bine); margin-top: 1.2rem; }
+.retired-note { border-left-color: var(--stone); margin-top: 1.2rem; }
 .together li.shared { border-color: var(--lupulin); color: var(--ink); }
 .together .num { font-size: 0.75em; color: var(--ink-faint); }
 

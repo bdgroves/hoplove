@@ -71,8 +71,13 @@ export function loadDataset() {
   // chose to add it.
   for (const doc of bySlug.values()) {
     doc.beers = doc.beers.filter((beer) => beer.scanned || (beer.hops ?? []).some((h) => h.hop));
+    // A beer the brewery has taken off its list stays in the file as
+    // retired: true (tools/ingest/beers.py) so its page keeps its address and
+    // its search traffic. It is kept apart here, so it counts toward nothing.
+    doc.retired = doc.beers.filter((beer) => beer.retired);
+    doc.beers = doc.beers.filter((beer) => !beer.retired);
   }
-  const breweries = [...bySlug.values()].filter((doc) => doc.beers.length);
+  const breweries = [...bySlug.values()].filter((doc) => doc.beers.length || doc.retired.length);
 
   // Hand corrections from the Edit form (tools/ingest/edit_beer.py), laid
   // over whatever the crawler or a scan wrote.
@@ -81,7 +86,7 @@ export function loadDataset() {
   for (const doc of breweries) {
     const b = overrides.breweries?.[doc.brewery?.slug];
     if (b) doc.brewery = { ...doc.brewery, ...b };
-    for (const beer of doc.beers) {
+    for (const beer of [...doc.beers, ...doc.retired]) {
       const e = overrides.beers?.[`${doc.brewery.slug}/${beer.slug}`];
       if (e) Object.assign(beer, e);
     }
