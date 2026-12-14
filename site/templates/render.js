@@ -93,6 +93,7 @@ ${siteHeader(base)}
 ${appBar(base, active)}
 ${body}
 ${THEME_TOGGLE}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6735f78105644b35a5b026c6e3c2b72a"}'></script>
 </body>
 </html>`;
 }
