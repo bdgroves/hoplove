@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://www.laddandlassbrewing.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-11'
+retrieved: '2026-12-15'
 beers:
   - slug: ish-fresh-hop-el-dorado-hazy-ipa
     name: (ish) Fresh Hop El Dorado Hazy IPA
@@ -44,6 +44,8 @@ beers:
     hops:
       - { hop: adeena, name: Adeena, as_written: Adeena }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+    retired: true
+    last_seen: '2026-12-11'
   - slug: fractal-sunset
     name: Fractal Sunset
     url: https://www.laddandlassbrewing.com/
@@ -191,6 +193,13 @@ beers:
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: citra, name: Citra, form: Cryo, as_written: Cryo Citra }
+  - slug: tiny-delight
+    name: Tiny Delight
+    url: https://www.laddandlassbrewing.com/
+    abv: 4.2
+    hops_as_written: Czech Saaz
+    hops:
+      - { hop: saaz-cz, name: Saaz, as_written: Czech Saaz }
   - slug: trampled-by-koalas
     name: Trampled by Koalas
     url: https://www.laddandlassbrewing.com/

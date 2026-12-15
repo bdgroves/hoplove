@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://www.chuckanutbrewery.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-11'
+retrieved: '2026-12-15'
 beers:
   - slug: bakers-beer
     name: Baker's Beer
@@ -91,6 +91,14 @@ beers:
     hops:
       - { hop: comet, name: Comet, as_written: Comet }
       - { hop: strata, name: Strata, as_written: Strata }
+  - slug: porter
+    name: Porter
+    url: https://www.chuckanutbrewery.com/pages/porter
+    abv: 5.5
+    hops_as_written: ' Ingredients HOPS: Perle, Spalter Select MALT: Pale, Brown Malt, Caramunich, Carafa Special II'
+    hops:
+      - { hop: perle, name: Perle, as_written: Perle }
+      - { hop: spalter-select, name: Spalter Select, as_written: Spalter Select }
   - slug: summer-pale-ale
     name: Summer Pale Ale
     url: https://www.chuckanutbrewery.com/pages/summer-pale-ale

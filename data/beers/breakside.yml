@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://breakside.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-11'
+retrieved: '2026-12-15'
 beers:
   - slug: distantfriends
     name: '#Distantfriends'
@@ -190,6 +190,15 @@ beers:
       - { hop: nectaron, name: NECTARON, as_written: NECTARON }
       - { hop: taiheke, name: TAIHEKE, as_written: TAIHEKE }
       - { hop: krush, name: KRUSH, as_written: KRUSH }
+  - slug: exciting-times
+    name: Exciting Times!
+    url: https://breakside.com/our/beer/exciting-times/
+    abv: 7.0
+    hops_as_written: Mosaic, Nelson Sauvin, NZH 106
+    hops:
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }
+      - { hop: null, name: NZH 106, as_written: NZH 106 }
   - slug: fresh-hop-cascade-wanderlust-ipa
     name: Fresh Hop Cascade Wanderlust IPA
     url: https://breakside.com/our/beer/fresh-hop-cascade-wanderlust-ipa/

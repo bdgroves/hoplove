@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://exnovobrew.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-11'
+retrieved: '2026-12-15'
 beers:
   - slug: 1995-called
     name: 1995 Called
@@ -924,6 +924,15 @@ beers:
   - slug: nevermore-2025
     name: Nevermore 2025
     url: https://exnovobrew.com/beer/nevermore-2025/
+    abv: 12.1
+    hops_as_written: Cascade, Chinook, Columbus
+    hops:
+      - { hop: cascade, name: Cascade, as_written: Cascade }
+      - { hop: chinook, name: Chinook, as_written: Chinook }
+      - { hop: columbus, name: Columbus, as_written: Columbus }
+  - slug: nevermore-2026
+    name: Nevermore 2026
+    url: https://exnovobrew.com/beer/nevermore-2026/
     abv: 12.1
     hops_as_written: Cascade, Chinook, Columbus
     hops:
