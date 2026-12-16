@@ -1,5 +1,13 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1621895631
+    date: '2026-12-16'
+    beer: Loza Farms Uno Más
+    brewery: 7 Seas Brewing
+    venue: Western State Hospital
+    comment: Well now that’s a bit different!!  Not sure I have had this hop before. 💥🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_16/766b9b918fbeca31c9f69fb17aca389a_c_1621895631_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1621895631
   - id: 1621437078
     date: '2026-12-13'
     beer: Spruce Tip IPA
