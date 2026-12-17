@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://cloudburstbrew.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-15'
+retrieved: '2026-12-17'
 beers:
   - slug: the-white-lotus-theme-song
     name: (The White Lotus Theme Song)
@@ -2327,6 +2327,15 @@ beers:
       - { hop: peacharine, name: Peacharine, as_written: Peacharine }
       - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson }
       - { hop: riwaka, name: Riwaka, as_written: Riwaka }
+  - slug: same-ghost-every-night
+    name: Same Ghost Every Night
+    url: https://www.cloudburstbrew.com/beer/same-ghost-every-night/
+    abv: 6.8
+    hops_as_written: ' Same Ghost Every Night IPA | 6.8% ABV | 60 IBU We keep our heads down quite a bit, as we grind out new IPA recipes every other week. But every once in a while, we look up and take a step back – sometimes, to find we’ve been walking in circles on the same track. The last time we brewed this recipe, it was just before the pandemic hit, and it was well received despite the impending global upheav...'
+    hops:
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+      - { hop: cascade, name: Cascade, as_written: Cascade }
   - slug: same-ghost-every-night-ipa
     name: Same Ghost Every Night IPA
     url: https://www.cloudburstbrew.com/beer/same-ghost-every-night-ipa/
