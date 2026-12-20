@@ -152,6 +152,7 @@ export function renderIndex({ hops, taxonomy, meta, beerCount = 0 }) {
   const body = `
 <header class="masthead">
   <div class="wrap">
+    <figure class="hero-photo"><img src="assets/hero.jpg" srcset="assets/hero-800.jpg 800w, assets/hero.jpg 1600w" sizes="(max-width: 72rem) 100vw, 72rem" width="1600" height="710" alt="A glass of beer on a fence post at the edge of a hop yard at golden hour, with a snowy volcano in the distance and fresh hop cones on the rail" fetchpriority="high"></figure>
     <div class="hero-brand"><img class="hero-badge" src="assets/hoplove-mark.svg" alt="HopLove: a hop cone with a heart in it" width="124" height="160">
     <h1 class="wordmark">Hop<span>Love</span></h1></div>
     <p class="standfirst">Look at a can, know the hops. Pick a Pacific Northwest
