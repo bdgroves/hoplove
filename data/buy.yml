@@ -16,5 +16,5 @@ sellers:
   - id: amazon
     name: Amazon
     search: https://www.amazon.com/s?k={q}+hop+pellets
-    tag: ""
+    tag: "brooksgroves-20"
     program: https://affiliate-program.amazon.com/
