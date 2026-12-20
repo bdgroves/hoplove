@@ -10,6 +10,9 @@
 import { mkdirSync, writeFileSync, cpSync, rmSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { loadDataset, DIST, ROOT, c } from './lib/load.js';
+import { readFileSync, existsSync } from 'node:fs';
+import YAML from 'yaml';
+const readYamlFile = (rel) => (existsSync(join(ROOT, rel)) ? YAML.parse(readFileSync(join(ROOT, rel), 'utf8')) : null) ?? {};
 import { rollupHop } from './lib/rollup.js';
 import { buildSimilarity } from './lib/similarity.js';
 import { renderIndex, renderHop } from '../site/templates/render.js';
@@ -54,6 +57,7 @@ const meta = {
   license: 'CC-BY-4.0',
   repository: 'https://github.com/bdgroves/hoplove',
   names: Object.fromEntries(hops.map((h) => [h.slug, h.name])),
+  buy: readYamlFile('data/buy.yml'),
 };
 
 const out = (p) => join(DIST, p);

@@ -114,7 +114,7 @@ export const footer = (base, meta) => `
     <p>Built ${esc(meta.built)} from ${meta.count} cultivar records.
     Data under CC BY 4.0, code under MIT.
     <a href="https://github.com/bdgroves/hoplove">Source and corrections on GitHub</a>.
-    Not affiliated with any hop breeder, farm or merchant; variety names are the
+    Not affiliated with any hop breeder or farm; variety names are the
     marks of their owners.</p>
   </div>
 </section>
@@ -359,6 +359,7 @@ export function renderHop({ hop, similar, taxonomy, sources, meta, acreageYears,
       ${hopBeersBlock(hop.beers, base, hop.name)}
       ${pairedBlock(hop, base, meta)}
       ${substitutesBlock(hop, similar)}
+      ${buyBlock(hop, meta.buy)}
       ${pedigreeLine ? `<section class="block"><h2>Pedigree</h2><p>${pedigreeLine}</p></section>` : ''}
       ${hop.meta.notes ? `<section class="block"><h2>Notes on this record</h2><p>${esc(hop.meta.notes)}</p></section>` : ''}
       <p class="fine nerd-links">For brewers and data folks: <a href="${base}api/v1/hops/${hop.slug}.json">this hop as JSON</a> ·
@@ -656,6 +657,29 @@ function usageBlock(hop, taxonomy) {
     ${timing.length ? `<p>Added at ${timing.map((t) => t.replace(/-/g, ' ')).join(', ')}.</p>` : ''}
     ${styles.length ? `<ul class="tags">${styles.map((s) => `<li>${esc(taxonomy.beerStyles[s]?.label ?? s)}</li>`).join('')}</ul>` : ''}
     <p class="callout">${products.length ? `Concentrated lupulin formats: ${products.join(', ')}.` : 'No concentrated lupulin format has been produced for this variety.'}</p>
+  </section>`;
+}
+
+/** Try it yourself: this hop's pellets at homebrew shops (data/buy.yml). A shop with a referral
+ *  code gets it added and the block says, in one line, that HopLove may earn a commission. */
+export function buyActive(buy) {
+  return (buy?.sellers ?? []).some((s) => (s.param ?? '').trim() || (s.tag ?? '').trim());
+}
+function buyBlock(hop, buy) {
+  const sellers = (buy?.sellers ?? []).filter((s) => s.id !== 'amazon' || (s.tag ?? '').trim());
+  if (!sellers.length) return '';
+  const q = encodeURIComponent(hop.name).replace(/%20/g, '+');
+  const link = (s) => {
+    let u = s.search.replace('{q}', q);
+    const extra = s.id === 'amazon' ? `tag=${encodeURIComponent(s.tag.trim())}` : (s.param ?? '').trim();
+    if (extra) u += (u.includes('?') ? '&' : '?') + extra;
+    return `<a class="buy-link" href="${esc(u)}" rel="noopener sponsored" target="_blank">${esc(s.name)} ↗</a>`;
+  };
+  const amazon = sellers.some((s) => s.id === 'amazon');
+  return `<section class="block buy-block"><h2>Try it yourself</h2>
+    <p>Brewing at home, or just want to smell it? ${esc(hop.name)} pellets at:</p>
+    <p class="buy-links">${sellers.map(link).join(' ')}</p>
+    ${buyActive(buy) ? `<p class="fine">Some of these links earn HopLove a small commission, at no extra cost to you.${amazon ? ' As an Amazon Associate HopLove earns from qualifying purchases.' : ''} It never changes what a page says about a hop.</p>` : ''}
   </section>`;
 }
 

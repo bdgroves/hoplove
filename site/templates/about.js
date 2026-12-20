@@ -1,5 +1,6 @@
 /** How HopLove works, in bar words, and what it is. /about/ */
 
+import { buyActive } from './render.js';
 import { shell, footer, esc, TIP_URL } from './render.js';
 
 export function renderAbout({ meta, stats }) {
@@ -120,8 +121,10 @@ export function renderAbout({ meta, stats }) {
     a hop database that shows its sources (the working name was HopLore) and grew a beer list, a camera and a lot of
     fresh hop season. The whole story is on the blog:
     <a href="https://brooksgroves.com/blog/hoplove-post.html">What's in the Can? Building HopLove</a>.</p>
-    <p>Nobody's selling you hops, and there are no ads. It isn't affiliated with any brewery, breeder, farm or
-    merchant; the variety names belong to their owners. The code and data are on
+    <p>There are no ads. ${buyActive(meta.buy)
+      ? "Each hop page links to shops where you can buy its pellets, and some of those links earn HopLove a small commission at no extra cost to you; it never changes what the data says."
+      : "Each hop page links to shops where you can buy its pellets; nobody pays HopLove for those links."}
+    It isn't affiliated with any brewery, breeder or farm; the variety names belong to their owners. The code and data are on
     <a href="https://github.com/bdgroves/hoplove">GitHub</a>.</p>
     <p class="fine">${stats.hops} hops · ${n(stats.beers)} beers · ${stats.breweries} breweries · ${stats.sources} sources ·
     last built ${esc(meta.built.slice(0, 10))}</p>

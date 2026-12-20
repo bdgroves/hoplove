@@ -1114,3 +1114,8 @@ body.searching .brewery > p.fine { display: none; }
 .smell-family h2 a:hover { color: var(--rust); }
 .smell-family .smell-tags { margin-top: 0.5rem; }
 .smell-hits { color: var(--ink-soft); }
+
+/* Try it yourself: buy links on hop pages */
+.buy-block .buy-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 .6rem; }
+.buy-link { display: inline-block; font: 500 .8rem/1 var(--font-mono, ui-monospace, monospace); text-decoration: none; padding: .5rem .85rem; border-radius: 999px; border: 1px solid currentColor; }
+.buy-link:hover { text-decoration: underline; }

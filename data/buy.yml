@@ -1,0 +1,27 @@
+# "Try it yourself" links on each hop page: pellets of that hop at shops that sell to homebrewers.
+# Links go straight to the shop with nothing added until a shop approves HopLove for its referral
+# program. Then put the code in `param` (added to the link) and the hop pages say so in one line.
+# Amazon links appear only once `tag` holds an Amazon Associates tracking ID (e.g. hoplove-20).
+sellers:
+  - id: yakima-valley-hops
+    name: Yakima Valley Hops
+    search: https://yakimavalleyhops.com/search?q={q}+hops
+    param: ""
+    program: null            # no public affiliate program found (Dec 2026): ask them
+  - id: morebeer
+    name: MoreBeer
+    search: https://www.morebeer.com/search?q={q}%20hops
+    param: ""
+    program: null            # affiliate program exists (homebrew blogs use it); apply via their site
+  - id: amazon
+    name: Amazon
+    search: https://www.amazon.com/s?k={q}+hop+pellets
+    tag: ""
+    program: https://affiliate-program.amazon.com/
+# Not on hop pages yet; here so the code lives in one place if HopLove joins.
+other:
+  - id: hopwtr
+    name: HOP WTR (hop water)
+    url: https://www.hopwtr.com/
+    param: ""
+    program: https://ui.awin.com/merchant-profile/74432   # Awin; 20% new / 5% returning, 30-day cookie (Dec 2026)
