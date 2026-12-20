@@ -12,16 +12,9 @@ sellers:
     name: MoreBeer
     search: https://www.morebeer.com/search?q={q}%20hops
     param: ""
-    program: null            # affiliate program exists (homebrew blogs use it); apply via their site
+    program: null            # no current public program found (Dec 2026): ask them
   - id: amazon
     name: Amazon
     search: https://www.amazon.com/s?k={q}+hop+pellets
     tag: ""
     program: https://affiliate-program.amazon.com/
-# Not on hop pages yet; here so the code lives in one place if HopLove joins.
-other:
-  - id: hopwtr
-    name: HOP WTR (hop water)
-    url: https://www.hopwtr.com/
-    param: ""
-    program: https://ui.awin.com/merchant-profile/74432   # Awin; 20% new / 5% returning, 30-day cookie (Dec 2026)
