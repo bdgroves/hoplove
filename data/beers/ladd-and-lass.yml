@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://www.laddandlassbrewing.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-17'
+retrieved: '2026-12-21'
 beers:
   - slug: ish-fresh-hop-el-dorado-hazy-ipa
     name: (ish) Fresh Hop El Dorado Hazy IPA
@@ -124,6 +124,14 @@ beers:
     hops_as_written: Fresh Strata from Coleman Farms
     hops:
       - { hop: strata, name: Strata, fresh: true, farm: Coleman Farms, as_written: Fresh Strata from Coleman Farms }
+  - slug: get-your-ryes-czeched
+    name: Get Your Ryes Czeched
+    url: https://www.laddandlassbrewing.com/
+    abv: 4.5
+    hops_as_written: Columbus, Czech Saaz
+    hops:
+      - { hop: columbus, name: Columbus, as_written: Columbus }
+      - { hop: saaz-cz, name: Saaz, as_written: Czech Saaz }
   - slug: howdy-friend
     name: Howdy, Friend
     url: https://www.laddandlassbrewing.com/
@@ -171,6 +179,8 @@ beers:
     hops_as_written: Hallertau Mittelfrüh
     hops:
       - { hop: hallertau-mittelfrueh, name: Mittelfrüh, as_written: Hallertau Mittelfrüh }
+    retired: true
+    last_seen: '2026-12-17'
   - slug: swinging-at-mirrors
     name: Swinging at Mirrors
     url: https://www.laddandlassbrewing.com/
@@ -181,6 +191,14 @@ beers:
       - { hop: citra, name: Citra, form: Cryo, as_written: Cryo Citra }
       - { hop: riwaka, name: Riwaka, as_written: Riwaka }
       - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }
+  - slug: the-dark-side-of-the-grain
+    name: The Dark Side of the Grain
+    url: https://www.laddandlassbrewing.com/
+    abv: 5.9
+    hops_as_written: Tettnang, Magnum
+    hops:
+      - { hop: tettnang, name: Tettnang, as_written: Tettnang }
+      - { hop: magnum, name: Magnum, as_written: Magnum }
   - slug: the-night-is-dark-and-full-of-terrors
     name: The Night Is Dark and Full of Terrors
     url: https://www.laddandlassbrewing.com/

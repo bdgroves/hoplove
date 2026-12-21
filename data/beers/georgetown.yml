@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://georgetownbeer.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-17'
+retrieved: '2026-12-21'
 beers:
   - slug: 0-69
     name: 0-69
@@ -1034,6 +1034,14 @@ beers:
       - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: krush, name: Krush, as_written: Krush }
       - { hop: citra, name: Citra, as_written: Citra }
+  - slug: night-baby
+    name: Night Baby
+    url: https://georgetownbeer.com/products/night-baby
+    abv: 10.0
+    hops_as_written: Columbus, Chinook
+    hops:
+      - { hop: columbus, name: Columbus, as_written: Columbus }
+      - { hop: chinook, name: Chinook, as_written: Chinook }
   - slug: oh-my-gourd-becky-look-at-her-squash
     name: Oh My Gourd, Becky, Look At Her Squash
     url: https://georgetownbeer.com/products/oh-my-gourd-becky-look-at-her-squash
@@ -1067,6 +1075,15 @@ beers:
       - { hop: citra, name: Citra, as_written: Citra }
       - { hop: columbus, name: Columbus, as_written: Columbus }
       - { hop: comet, name: Comet, as_written: Comet }
+  - slug: sweet-harriet
+    name: Sweet Harriet
+    url: https://georgetownbeer.com/products/sweet-harriet
+    abv: 6.5
+    hops_as_written: Mandarina, Nectaron, Rakau
+    hops:
+      - { hop: mandarina-bavaria, name: Mandarina Bavaria, as_written: Mandarina }
+      - { hop: nectaron, name: Nectaron, as_written: Nectaron }
+      - { hop: rakau, name: Rakau, as_written: Rakau }
   - slug: tavern-beer
     name: Tavern Beer
     url: https://georgetownbeer.com/products/tavern-beer
@@ -1101,6 +1118,14 @@ beers:
       - { hop: strata, name: Strata, as_written: Strata }
       - { hop: cascade, name: Cascade, as_written: Cascade }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+  - slug: what-fresh-lunacy-is-this
+    name: What Fresh Lunacy Is This
+    url: https://georgetownbeer.com/products/what-fresh-lunacy-is-this
+    abv: 5.3
+    hops_as_written: Challenger, Fuggle
+    hops:
+      - { hop: challenger, name: Challenger, as_written: Challenger }
+      - { hop: fuggle, name: Fuggle, as_written: Fuggle }
   - slug: wild-bines
     name: Wild Bines
     url: https://georgetownbeer.com/products/wild-bines

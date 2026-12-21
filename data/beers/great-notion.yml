@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://greatnotion.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-17'
+retrieved: '2026-12-21'
 beers:
   - slug: alpha
     name: Alpha
@@ -40,6 +40,13 @@ beers:
     hops:
       - { hop: strata, name: Strata, as_written: Strata }
       - { hop: vic-secret, name: Vic Secret, as_written: Vic Secret }
+  - slug: chicken-fried-steak-1
+    name: Chicken Fried Steak
+    url: https://greatnotion.com/products/chicken-fried-steak-1
+    abv: 5.1
+    hops_as_written: Quantity Decrease quantity for Chicken Fried Steak  Chicken Fried Steak – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown Californi...
+    hops:
+      - { hop: liberty, name: Liberty, as_written: Liberty }
   - slug: dead-end
     name: Dead End
     url: https://greatnotion.com/products/dead-end
@@ -86,6 +93,13 @@ beers:
     url: https://greatnotion.com/products/juice-jr
     abv: 6.0
     hops_as_written: Quantity Decrease quantity for Juice Jr.  – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sacramento Fulfillment Cente...
+    hops:
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+  - slug: juice-sr
+    name: Juice Sr.
+    url: https://greatnotion.com/products/juice_sr
+    abv: 10.6
+    hops_as_written: Quantity Decrease quantity for Juice Sr.  – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sacramento Fulfillment Cente...
     hops:
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
   - slug: laser-wolf
@@ -145,6 +159,14 @@ beers:
       - { hop: hallertau-mittelfrueh, name: Hallertau Mittelfruh, as_written: Hallertau Mittelfruh }
       - { hop: mandarina-bavaria, name: Mandarina Bavaria, as_written: Mandarina Bavaria }
       - { hop: sterling, name: Sterling, as_written: Sterling }
+  - slug: orange-creamsicle
+    name: Orange Creamsicle
+    url: https://greatnotion.com/products/orange_creamsicle
+    abv: 7.0
+    hops_as_written: Quantity Decrease quantity for Orange Creamsicle  Orange Creamsicle – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sa...
+    hops:
+      - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+      - { hop: motueka, name: Motueka, as_written: Motueka }
   - slug: over-ripe-ipa
     name: Over Ripe
     url: https://greatnotion.com/products/over_ripe_ipa
@@ -193,6 +215,16 @@ beers:
     hops_as_written: Quantity Decrease quantity for Ripe AF  Ripe AF – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sacramento Fulfillment...
     hops:
       - { hop: citra, name: Citra, as_written: Citra }
+  - slug: stone-to-the-bone
+    name: Stone to the Bone
+    url: https://greatnotion.com/products/stone-to-the-bone
+    abv: 8.1
+    hops_as_written: Quantity Decrease quantity for Stone to the Bone  Stone to the Bone – Great Notion Skip to content Our hop waters and sodas ship nationwide! Shop by Location Shipping Anchorage, Alaska California Kentucky Nebraska New Hampshire North Dakota Ohio Oregon Pennsylvania Washington Washington DC Vermont Virginia Nationwide Oregon Alberta Northwest Beaverton Washington Ballard Georgetown California Sa...
+    hops:
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: el-dorado, name: El Dorado, as_written: El Dorado }
+      - { hop: galaxy, name: Galaxy, as_written: Galaxy }
   - slug: super-ripe
     name: Super Ripe
     url: https://greatnotion.com/products/super_ripe
