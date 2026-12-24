@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://www.barleybrownsbeer.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-21'
+retrieved: '2026-12-24'
 beers:
   - slug: 80-eighty-shilling
     name: 80/- (Eighty Shilling)
@@ -14,6 +14,8 @@ beers:
     hops_as_written: Light and refreshing. This traditional export strength Scottish ale uses floor malted Marris Otter and light additions of East Kent Golding Hops.
     hops:
       - { hop: east-kent-golding, name: East Kent Golding, as_written: East Kent Golding }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: ales-for-als-ipa
     name: Ales For Als IPA
     url: https://www.barleybrownsbeer.com/
@@ -22,6 +24,8 @@ beers:
     hops:
       - { hop: citra, name: Citra, as_written: Citra }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: armstrong-nugget
     name: Armstrong Nugget
     url: https://www.barleybrownsbeer.com/
@@ -29,6 +33,8 @@ beers:
     hops_as_written: Brewed for Miner's Jubilee and named after the 80.4 oz. gold nugget on display U.S. Bank. We use only Nugget hops to make this big golden ale.
     hops:
       - { hop: nugget, name: Nugget, as_written: Nugget }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: disorder-stout
     name: Disorder Stout
     url: https://www.barleybrownsbeer.com/
@@ -37,6 +43,8 @@ beers:
     hops:
       - { hop: newport, name: Newport, as_written: Newport }
       - { hop: cascade, name: Cascade, as_written: cascade }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: e-s-b
     name: E.S.B.
     url: https://www.barleybrownsbeer.com/
@@ -47,6 +55,8 @@ beers:
       - { hop: crystal, name: Crystal, as_written: Crystal }
       - { hop: cascade, name: Cascade, as_written: Cascade }
       - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: forklift-double-ipa
     name: Forklift Double IPA
     url: https://www.barleybrownsbeer.com/
@@ -59,15 +69,15 @@ beers:
       - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: amarillo, name: Amarillo, as_written: Amarillo }
       - { hop: ahtanum, name: Ahtanum, as_written: ahtanum }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: handtruck-pale-ale
-    name: Handtruck pale ale
+    name: HandTruck Pale Ale
     url: https://www.barleybrownsbeer.com/
     abv: 5.5
-    hops_as_written: American-stlye pale ale uses centennial, citra, simcoe and mosaic hops to give a fresh citrus aroma, with hints of grapefruit and pine.
+    hops_as_written: American-style pale ale Galaxy, Cityr and mosaic hops give a fresh citrus aroma, with hints of grapefruit and pine.
     hops:
-      - { hop: centennial, name: Centennial, as_written: centennial }
-      - { hop: citra, name: Citra, as_written: citra }
-      - { hop: simcoe, name: Simcoe, as_written: simcoe }
+      - { hop: galaxy, name: Galaxy, as_written: Galaxy }
       - { hop: mosaic, name: Mosaic, as_written: mosaic }
   - slug: headshake-ipa
     name: Headshake IPA
@@ -77,6 +87,8 @@ beers:
     hops:
       - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: citra, name: Citra, as_written: Citra }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: hot-blonde
     name: Hot Blonde
     url: https://www.barleybrownsbeer.com/
@@ -88,12 +100,12 @@ beers:
     name: Pallet Jack IPA
     url: https://www.barleybrownsbeer.com/
     abv: 7.0
-    hops_as_written: the awesome blend of Columbus, citra, Amarillo and simcoe hops bombard this ipa with flavors of citrus, tropical fruit, and a little bit of pine. the light malt flavor comes from 2-row barley and a touch of crystal malt. 2012 GABF Silver. 2013 National IPA Champion.
+    hops_as_written: Our Flagship IPA. Simcoe, Citra, Chinook, and Amarillo Hops. Flavors of citrus, tropical fruit, and a little bit of pine. the light malt flavor comes from 2-row barley and a touch of crystal malt.
     hops:
-      - { hop: columbus, name: Columbus, as_written: Columbus }
-      - { hop: citra, name: Citra, as_written: citra }
+      - { hop: simcoe, name: Simcoe, as_written: Simcoe }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: amarillo, name: Amarillo, as_written: Amarillo }
-      - { hop: simcoe, name: Simcoe, as_written: simcoe }
   - slug: point-blank-red-pbr
     name: Point Blank Red (PBR)
     url: https://www.barleybrownsbeer.com/
@@ -109,6 +121,8 @@ beers:
     hops:
       - { hop: copper, name: Copper, as_written: copper }
       - { hop: cascade, name: Cascade, as_written: Cascade }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: tank-slapper-iiipa
     name: Tank Slapper IIIPA
     url: https://www.barleybrownsbeer.com/
@@ -117,14 +131,15 @@ beers:
     hops:
       - { hop: simcoe, name: Simcoe, as_written: simcoe }
       - { hop: chinook, name: Chinook, as_written: Chinook }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: tumble-off-pale-ale
     name: Tumble Off Pale Ale
     url: https://www.barleybrownsbeer.com/
     abv: 5.7
-    hops_as_written: american style pale ale. named after a ski run at anthony lakes. medium bodied, brewed with amarillo and cascade hops. maxim magazine named it as one of their top 25 beers in 2010.
+    hops_as_written: American-style pale ale. Named after a ski run at Anthony Lakes Ski Resort. Cascade Hops!
     hops:
-      - { hop: amarillo, name: Amarillo, as_written: amarillo }
-      - { hop: cascade, name: Cascade, as_written: cascade }
+      - { hop: cascade, name: Cascade, as_written: Cascade }
   - slug: twisted-whisker-scotch-ale
     name: Twisted Whisker Scotch Ale
     url: https://www.barleybrownsbeer.com/
@@ -132,6 +147,8 @@ beers:
     hops_as_written: A traditional scotch ale, brewed with floor malted marris otter barley, some dark crystal malt and a bit of peat smoked barley. hops are east kent goldings.
     hops:
       - { hop: golding-uk, name: Golding (UK), as_written: goldings }
+    retired: true
+    last_seen: '2026-12-21'
   - slug: wfo-ipa
     name: WFO IPA
     url: https://www.barleybrownsbeer.com/
@@ -140,3 +157,5 @@ beers:
     hops:
       - { hop: cascade, name: Cascade, as_written: cascade }
       - { hop: simcoe, name: Simcoe, as_written: simcoe }
+    retired: true
+    last_seen: '2026-12-21'

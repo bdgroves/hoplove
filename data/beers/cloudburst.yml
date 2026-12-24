@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://cloudburstbrew.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-21'
+retrieved: '2026-12-24'
 beers:
   - slug: the-white-lotus-theme-song
     name: (The White Lotus Theme Song)
@@ -725,6 +725,16 @@ beers:
       - { hop: krush, name: Krush, as_written: Krush }
       - { hop: warrior, name: Warrior, as_written: Warrior }
       - { hop: columbus, name: Columbus, form: Cryo, as_written: Columbus }
+  - slug: dubious-miracle
+    name: Dubious Miracle
+    url: https://www.cloudburstbrew.com/beer/dubious-miracle/
+    abv: 6.5
+    hops_as_written: ' Dubious Miracle IPA | 6.5% ABV | 57 IBU Welp, it’s Christmas this week. And whether you believe in (ambiguous motion to the air) or not, at least most of us get to celebrate a day not off of work (side bar: shout out to those who work on public holidays). Even if said day revolves around a 2,000 year old story about the birth of a dude that *allegedly* came out of a woman that never had sex be...'
+    hops:
+      - { hop: most, name: Most, as_written: most }
+      - { hop: meridian, name: Meridian, as_written: Meridian }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: chinook, name: Chinook, as_written: Chinook }
   - slug: dude-interrupting
     name: Dude Interrupting IPA
     url: https://www.cloudburstbrew.com/beer/dude-interrupting/
