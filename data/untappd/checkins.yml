@@ -1,5 +1,21 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1625086562
+    date: '2026-12-27'
+    beer: Mr. Mustachio IPA
+    brewery: Rainy Daze Brewing Company
+    venue: Peaks and Pints Bottleshop, Taproom and Eatery
+    comment: Love that NZ hop!  So good. 💯🔥🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_27/3b88c0c97a51b4b75f533d95b09dda98_c_1625086562_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1625086562
+  - id: 1625084998
+    date: '2026-12-27'
+    beer: Holiday Joy
+    brewery: Eredità Beer
+    venue: Peaks and Pints Bottleshop, Taproom and Eatery
+    comment: Love that hop mix!  Don’t think I have ever had a beer from Connecticut before.  💯🔥🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_27/5cf329e16e823571aa351a9d96e721de_c_1625084998_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1625084998
   - id: 1621895631
     date: '2026-12-16'
     beer: Loza Farms Uno Más
