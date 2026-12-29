@@ -339,6 +339,7 @@ export function renderHop({ hop, similar, taxonomy, sources, meta, acreageYears,
   <div class="sheet-head">
     <h1>${esc(hop.name)} <span class="h1-kind">hops</span></h1>
     ${hop.aroma?.summary ? `<p class="standfirst">${esc(hop.aroma.summary)}</p>` : ''}
+    ${buyButton(hop, meta.buy)}
     <div class="idents">
       <div class="purpose" data-purpose="${hop.purpose}"><b>${hop.purpose === 'dual' ? 'Dual purpose' : cap(hop.purpose)}</b></div>
       ${idents.map(([k, v]) => `<div>${esc(k)} <b>${esc(v)}</b></div>`).join('\n      ')}
@@ -666,18 +667,26 @@ function usageBlock(hop, taxonomy) {
 export function buyActive(buy) {
   return (buy?.sellers ?? []).some((s) => (s.param ?? '').trim() || (s.tag ?? '').trim());
 }
+function sellerUrl(s, hop) {
+  let u = s.search.replace('{q}', encodeURIComponent(hop.name).replace(/%20/g, '+'));
+  const extra = s.id === 'amazon' ? `tag=${encodeURIComponent(s.tag.trim())}` : (s.param ?? '').trim();
+  if (extra) u += (u.includes('?') ? '&' : '?') + extra;
+  return u;
+}
+/** The gold Amazon button near the top of a hop page. Only for hops that turn up in at least one beer
+ *  here: the rest are mostly experimental or rare, and a big button would lead to an empty search. */
+function buyButton(hop, buy) {
+  const s = (buy?.sellers ?? []).find((x) => x.id === 'amazon' && (x.tag ?? '').trim());
+  if (!s || !hop.beers?.length) return '';
+  return `<p class="buy-top"><a class="buy-gold" href="${esc(sellerUrl(s, hop))}" rel="noopener sponsored" target="_blank">Buy ${esc(hop.name)} on Amazon ↗</a>
+      <span class="buy-note">Paid link · <a href="#try-it">other shops</a></span></p>`;
+}
 function buyBlock(hop, buy) {
   const sellers = (buy?.sellers ?? []).filter((s) => s.id !== 'amazon' || (s.tag ?? '').trim());
   if (!sellers.length) return '';
-  const q = encodeURIComponent(hop.name).replace(/%20/g, '+');
-  const link = (s) => {
-    let u = s.search.replace('{q}', q);
-    const extra = s.id === 'amazon' ? `tag=${encodeURIComponent(s.tag.trim())}` : (s.param ?? '').trim();
-    if (extra) u += (u.includes('?') ? '&' : '?') + extra;
-    return `<a class="buy-link" href="${esc(u)}" rel="noopener sponsored" target="_blank">${esc(s.name)} ↗</a>`;
-  };
+  const link = (s) => `<a class="buy-link" href="${esc(sellerUrl(s, hop))}" rel="noopener sponsored" target="_blank">${esc(s.name)} ↗</a>`;
   const amazon = sellers.some((s) => s.id === 'amazon');
-  return `<section class="block buy-block"><h2>Try it yourself</h2>
+  return `<section class="block buy-block" id="try-it"><h2>Try it yourself</h2>
     <p>Brewing at home, or just want to smell it? ${esc(hop.name)} pellets at:</p>
     <p class="buy-links">${sellers.map(link).join(' ')}</p>
     ${buyActive(buy) ? `<p class="fine">Some of these links earn HopLove a small commission, at no extra cost to you.${amazon ? ' As an Amazon Associate HopLove earns from qualifying purchases.' : ''} It never changes what a page says about a hop.</p>` : ''}

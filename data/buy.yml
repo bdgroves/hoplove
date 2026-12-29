@@ -2,6 +2,8 @@
 # Links go straight to the shop with nothing added until a shop approves HopLove for its referral
 # program. Then put the code in `param` (added to the link) and the hop pages say so in one line.
 # Amazon links appear only once `tag` holds an Amazon Associates tracking ID (e.g. hoplove-20).
+# With a tag set, hops that turn up in at least one beer here also get the gold "Buy on Amazon" button
+# near the top of their page (buyButton in site/templates/render.js).
 sellers:
   - id: yakima-valley-hops
     name: Yakima Valley Hops
