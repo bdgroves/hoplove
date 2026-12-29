@@ -1,5 +1,10 @@
 about: Brooks's own ratings, set on HopLove (tools/ingest/rating.py). 0.25-5 caps, like Untappd.
 ratings:
+  - brewery: inj3575-zz
+    beer: inj3575alpha-page-inj3575page-summary-inj3575sum
+    name: "Inj3575Rate\npage=INJ3575RPAGE\nsummary=INJ3575RSUM (Inj3575 Brewing Zz)"
+    stars: 4.0
+    date: '2026-12-29'
   - brewery: block-15
     beer: animal-cookies-fresh-hop
     name: Animal Cookies - Fresh Hop (Block 15 Brewing)
