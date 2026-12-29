@@ -5,8 +5,17 @@ brewery:
   state: OR
   url: https://www.sunriverbrewingcompany.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-24'
+retrieved: '2026-12-29'
 beers:
+  - slug: alligators-love-marshmallows
+    name: Alligators Love Marshmallows
+    url: https://www.sunriverbrewingcompany.com/beer/alligators-love-marshmallows/
+    abv: 6.8
+    hops_as_written: Citra Cryo, Sabro DynaBoost, Dolcita, Tangier, Dolcita Quantum Brite Contains
+    hops:
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: sabro, name: Sabro, as_written: Sabro }
+      - { hop: dolcita, name: Dolcita, as_written: Dolcita }
   - slug: applied-science
     name: Applied Science
     url: https://www.sunriverbrewingcompany.com/beer/applied-science/
@@ -18,6 +27,21 @@ beers:
       - { hop: comet, name: Comet, as_written: Comet }
       - { hop: simcoe, name: Simcoe, form: Cryo, as_written: Simcoe }
       - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+  - slug: batch-10000
+    name: Batch 10,000
+    url: https://www.sunriverbrewingcompany.com/beer/batch-10000/
+    abv: 7.0
+    hops_as_written: Helios, Krush, Krush Cryo, Strata, Citra Dynaboost, Citra Cryo, Columbus, Nelson Sauvin, Nelson Sauvin Cryo, Nelson Sauvin Subzero Hop Kief, NZ Rhapzody Contains
+    hops:
+      - { hop: helios, name: Helios, as_written: Helios }
+      - { hop: krush, name: Krush, as_written: Krush }
+      - { hop: krush, name: Krush, form: Cryo, as_written: Krush }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: columbus, name: Columbus, as_written: Columbus }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, form: Cryo, as_written: Nelson Sauvin }
   - slug: burlington
     name: Burlington
     url: https://www.sunriverbrewingcompany.com/beer/burlington/
@@ -33,6 +57,13 @@ beers:
     hops_as_written: Nugget Contains
     hops:
       - { hop: nugget, name: Nugget, as_written: Nugget }
+  - slug: candy-cap-cocoa-cow
+    name: Candy Cap Cocoa Cow
+    url: https://www.sunriverbrewingcompany.com/beer/candy-cap-cocoa-cow/
+    abv: 7.0
+    hops_as_written: 'Chinook Contains: Lactose'
+    hops:
+      - { hop: chinook, name: Chinook, as_written: Chinook }
   - slug: che-figata
     name: Che Figata
     url: https://www.sunriverbrewingcompany.com/beer/che-figata/
@@ -57,6 +88,25 @@ beers:
     hops:
       - { hop: saaz-cz, name: Saaz, as_written: Czech Saaz }
       - { hop: chinook, name: Chinook, as_written: Chinook }
+  - slug: deseo-de-noche
+    name: Deseo De Noche
+    url: https://www.sunriverbrewingcompany.com/beer/deseo-de-noche/
+    abv: 4.7
+    hops_as_written: Nugget, GR Hersbrucker, Saaz Contains
+    hops:
+      - { hop: nugget, name: Nugget, as_written: Nugget }
+      - { hop: hersbrucker, name: Hersbrucker, as_written: Hersbrucker }
+      - { hop: saaz-cz, name: Saaz, as_written: Saaz }
+  - slug: desperately-seeking-citra
+    name: Desperately Seeking Citra
+    url: https://www.sunriverbrewingcompany.com/beer/desperately-seeking-citra/
+    abv: 6.8
+    hops_as_written: Citra, Citra Cryo, Citra Dynaboost, Citra Quantum, Strata, Comet CGX Contains
+    hops:
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: comet, name: Comet, as_written: Comet }
   - slug: emotional-support-peacock
     name: Emotional Support Peacock
     url: https://www.sunriverbrewingcompany.com/beer/emotional-support-peacock/
@@ -75,6 +125,19 @@ beers:
       - { hop: simcoe, name: Simcoe, form: Cryo, as_written: Simcoe }
       - { hop: citra, name: Citra, as_written: Citra }
       - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+  - slug: fission-chips
+    name: Fission Chips
+    url: https://www.sunriverbrewingcompany.com/beer/fission-chips/
+    abv: 7.2
+    hops_as_written: Citra Cryo, Columbus, Strata, Citra Dynaboost, Anchovy, Tangier, Mosaic, Nelson Sauvin Subzero Hop Kief Contains
+    hops:
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: columbus, name: Columbus, as_written: Columbus }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: anchovy, name: Anchovy, as_written: Anchovy }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }
   - slug: flowable
     name: Flowable
     url: https://www.sunriverbrewingcompany.com/beer/flowable/
@@ -91,6 +154,13 @@ beers:
     hops:
       - { hop: chinook, name: Chinook, as_written: Chinook }
       - { hop: cascade, name: Cascade, as_written: Cascade }
+  - slug: harvest-mooooon
+    name: Harvest Mooooon
+    url: https://www.sunriverbrewingcompany.com/beer/harvest-mooooon/
+    abv: 7.0
+    hops_as_written: 'Chinook Contains: Lactose'
+    hops:
+      - { hop: chinook, name: Chinook, as_written: Chinook }
   - slug: hawaiian-haze
     name: Hawaiian Haze
     url: https://www.sunriverbrewingcompany.com/beer/hawaiian-haze/
@@ -120,6 +190,16 @@ beers:
     hops:
       - { hop: mount-hood, name: Mount Hood, as_written: Mt. Hood }
       - { hop: liberty, name: Liberty, as_written: Liberty }
+  - slug: hoodoo-hazy
+    name: Hoodoo Hazy
+    url: https://www.sunriverbrewingcompany.com/beer/hoodoo-hazy/
+    abv: 6.3
+    hops_as_written: Citra Cryo, Citra Dynaboost, Krush, Krush Cryo, Citra Quantum Brite Contains
+    hops:
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: krush, name: Krush, as_written: Krush }
+      - { hop: krush, name: Krush, form: Cryo, as_written: Krush }
   - slug: lava-lands
     name: Lava Lands
     url: https://www.sunriverbrewingcompany.com/beer/lava-lands/
@@ -144,6 +224,41 @@ beers:
     hops_as_written: 'Columbus | Other Ingredients: Lactose, Cocoa Nibs, Coffee Contains'
     hops:
       - { hop: columbus, name: Columbus, as_written: Columbus }
+  - slug: more-stuffin-please
+    name: More Stuffin' Please
+    url: https://www.sunriverbrewingcompany.com/beer/more-stuffin-please/
+    abv: 7.0
+    hops_as_written: Apollo, Citra, Citra Cryo, Columbus, Amarillo® CGX, Azacca, Amarillo® Contains
+    hops:
+      - { hop: apollo, name: Apollo, as_written: Apollo }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: columbus, name: Columbus, as_written: Columbus }
+      - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+      - { hop: azacca, name: Azacca, as_written: Azacca }
+  - slug: mouse-king
+    name: Mouse King
+    url: https://www.sunriverbrewingcompany.com/beer/mouse-king/
+    abv: 6.5
+    hops_as_written: Apollo, Strata, Mosaic Cryo, Mosaic Dynaboost, Nectaron Cryo, Nelson Sauvin, Nelson Subzero Hop Kief Contains
+    hops:
+      - { hop: apollo, name: Apollo, as_written: Apollo }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: mosaic, name: Mosaic, form: Cryo, as_written: Mosaic }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: nectaron, name: Nectaron, form: Cryo, as_written: Nectaron }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }
+  - slug: pilsner
+    name: Pilsner
+    url: https://www.sunriverbrewingcompany.com/beer/pilsner/
+    abv: 5.0
+    hops_as_written: Nugget, Spalter Select, Saphir, Hallertau Mittlefruh, Hersbrucker Contains
+    hops:
+      - { hop: nugget, name: Nugget, as_written: Nugget }
+      - { hop: spalter-select, name: Spalter Select, as_written: Spalter Select }
+      - { hop: saphir, name: Saphir, as_written: Saphir }
+      - { hop: hallertau-mittelfrueh, name: Hallertau Mittelfruh, as_written: Hallertau }
+      - { hop: hersbrucker, name: Hersbrucker, as_written: Hersbrucker }
   - slug: reflection-therapy
     name: Reflection Therapy
     url: https://www.sunriverbrewingcompany.com/beer/reflection-therapy/
@@ -175,6 +290,18 @@ beers:
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: mosaic, name: Mosaic, form: Cryo, as_written: Mosaic }
       - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+  - slug: shepard-tone
+    name: Shepard Tone
+    url: https://www.sunriverbrewingcompany.com/beer/shepard-tone/
+    abv: 6.8
+    hops_as_written: Krush Cryo, Mosaic Incognito, Vic Secret, Mosaic Cryo, Sultana, Citra Quantum Contains
+    hops:
+      - { hop: krush, name: Krush, form: Cryo, as_written: Krush }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: vic-secret, name: Vic Secret, as_written: Vic Secret }
+      - { hop: mosaic, name: Mosaic, form: Cryo, as_written: Mosaic }
+      - { hop: sultana, name: Sultana, as_written: Sultana }
+      - { hop: citra, name: Citra, as_written: Citra }
   - slug: shred-head
     name: Shred Head
     url: https://www.sunriverbrewingcompany.com/beer/shred-head/
@@ -202,6 +329,17 @@ beers:
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: citra, name: Citra, as_written: Citra }
       - { hop: krush, name: Krush, form: Cryo, as_written: Krush }
+  - slug: the-day-has-come
+    name: The Day Has Come
+    url: https://www.sunriverbrewingcompany.com/beer/the-day-has-come/
+    abv: 6.8
+    hops_as_written: Mosaic Cryo, Mosaic Incognito, Thora, Krush Cryo, Tangier, Citra Quantum Contains
+    hops:
+      - { hop: mosaic, name: Mosaic, form: Cryo, as_written: Mosaic }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: thora, name: Thora, as_written: Thora }
+      - { hop: krush, name: Krush, form: Cryo, as_written: Krush }
+      - { hop: citra, name: Citra, as_written: Citra }
   - slug: thorns-udders
     name: Thorns & Udders
     url: https://www.sunriverbrewingcompany.com/beer/thorns-udders/
@@ -209,6 +347,16 @@ beers:
     hops_as_written: Columbus Contains
     hops:
       - { hop: columbus, name: Columbus, as_written: Columbus }
+  - slug: traffic-circle
+    name: Traffic Circle
+    url: https://www.sunriverbrewingcompany.com/beer/traffic-circle/
+    abv: 6.8
+    hops_as_written: Krush Cryo, Citra Incognito, Galaxy, Citra Cryo, NZ Rhapzody, Wai Iti Subzero Hop Kief Contains
+    hops:
+      - { hop: krush, name: Krush, form: Cryo, as_written: Krush }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: galaxy, name: Galaxy, as_written: Galaxy }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
   - slug: vermont-vacation
     name: Vermont Vacation
     url: https://www.sunriverbrewingcompany.com/beer/vermont-vacation/
@@ -230,3 +378,28 @@ beers:
       - { hop: columbus, name: Columbus, as_written: Columbus }
       - { hop: columbus, name: Columbus, form: Cryo, as_written: Columbus }
       - { hop: simcoe, name: Simcoe, form: Cryo, as_written: Simcoe }
+  - slug: vicious-3-0
+    name: Vicious 3.0
+    url: https://www.sunriverbrewingcompany.com/beer/vicious-3-0/
+    abv: 3.0
+    hops_as_written: Helios, Citra Cryo, Amarillo, Simcoe Cryo, Columbus Cryo, Comet, Tangier, Citra Quantum Contains
+    hops:
+      - { hop: helios, name: Helios, as_written: Helios }
+      - { hop: citra, name: Citra, form: Cryo, as_written: Citra }
+      - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+      - { hop: simcoe, name: Simcoe, form: Cryo, as_written: Simcoe }
+      - { hop: columbus, name: Columbus, form: Cryo, as_written: Columbus }
+      - { hop: comet, name: Comet, as_written: Comet }
+      - { hop: citra, name: Citra, as_written: Citra }
+  - slug: what-a-butte
+    name: What A Butte
+    url: https://www.sunriverbrewingcompany.com/beer/what-a-butte/
+    abv: 6.5
+    hops_as_written: Apollo, Strata, Mosaic Cryo, Mosaic Dynaboost, Nectaron Cryo, Nelson Sauvin, Nelson Subzero Hop Kief Contains
+    hops:
+      - { hop: apollo, name: Apollo, as_written: Apollo }
+      - { hop: strata, name: Strata, as_written: Strata }
+      - { hop: mosaic, name: Mosaic, form: Cryo, as_written: Mosaic }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
+      - { hop: nectaron, name: Nectaron, form: Cryo, as_written: Nectaron }
+      - { hop: nelson-sauvin, name: Nelson Sauvin, as_written: Nelson Sauvin }

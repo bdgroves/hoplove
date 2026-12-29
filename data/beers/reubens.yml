@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://reubensbrews.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-24'
+retrieved: '2026-12-29'
 beers:
   - slug: 2-x-2-x
     name: 2 x 2 x 2
@@ -351,6 +351,15 @@ beers:
       - { hop: citra, name: Citra, as_written: Citra }
       - { hop: simcoe, name: Simcoe, as_written: Simcoe }
       - { hop: amarillo, name: Amarillo, as_written: Amarillo }
+  - slug: big-whoop-ipa
+    name: Big Whoop IPA
+    url: https://www.reubensbrews.com/beer/big-whoop-ipa/
+    abv: 2.9
+    hops_as_written: Simcoe, Citra, Amarillo
+    hops:
+      - { hop: simcoe, name: Simcoe, as_written: Simcoe }
+      - { hop: citra, name: Citra, as_written: Citra }
+      - { hop: amarillo, name: Amarillo, as_written: Amarillo }
   - slug: bine-barrel-loral
     name: 'Bine & Barrel: Loral'
     url: https://www.reubensbrews.com/beer/bine-barrel-loral/
@@ -597,6 +606,14 @@ beers:
       - { hop: simcoe, name: Simcoe, as_written: Simcoe® }
       - { hop: motueka, name: Motueka, as_written: Motueka }
       - { hop: azacca, name: Azacca, as_written: Azacca® }
+  - slug: false-spring-ipa
+    name: False Spring IPA
+    url: https://www.reubensbrews.com/beer/false-spring-ipa/
+    abv: 6.0
+    hops_as_written: Krush, Mosaic
+    hops:
+      - { hop: krush, name: Krush, as_written: Krush }
+      - { hop: mosaic, name: Mosaic, as_written: Mosaic }
   - slug: fantastic-summer
     name: Fantastic Summer
     url: https://www.reubensbrews.com/beer/fantastic-summer/
@@ -1629,6 +1646,13 @@ beers:
       - { hop: idaho-7, name: Idaho 7, as_written: Idaho 7 }
       - { hop: mosaic, name: Mosaic, as_written: Mosaic }
       - { hop: strata, name: Strata, as_written: Strata }
+  - slug: party-on-light
+    name: Party On Light
+    url: https://www.reubensbrews.com/beer/party-on-light/
+    hops_as_written: Perle, Hallertau Mittelfrüh
+    hops:
+      - { hop: perle, name: Perle, as_written: Perle }
+      - { hop: hallertau-mittelfrueh, name: Mittelfrüh, as_written: Hallertau Mittelfrüh }
   - slug: party-on-fresh-hop-na-ipa
     name: 'Party On: Fresh Hop NA IPA'
     url: https://www.reubensbrews.com/beer/party-on-fresh-hop-na-ipa/
