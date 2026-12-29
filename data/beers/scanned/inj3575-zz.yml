@@ -1,0 +1,19 @@
+brewery:
+  slug: inj3575-zz
+  name: Inj3575 Brewing Zz
+  city: Unknown
+  state: WA
+  url:
+generated_by: 'HopLove scans (/scan/): photographed or pasted by a person, hops matched by tools/ingest/scanned_beer.py'
+retrieved: '2026-12-29'
+beers:
+  - slug: inj3575alpha-page-inj3575page-summary-inj3575sum
+    name: "Inj3575Alpha\npage=INJ3575PAGE\nsummary=INJ3575SUM"
+    url:
+    style: IPA
+    abv: 6.5
+    hops_as_written: Citra
+    scanned_from: text
+    scanned: '2026-12-29'
+    hops:
+      - { hop: citra, name: Citra, as_written: Citra }
