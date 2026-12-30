@@ -46,6 +46,10 @@ analytics:
       - { source: ychr, low: 12.0, high: 17.0 }
       - { source: barthhaas, low: 11.6, high: 17.0, note: Range over the last 4 crop years. }
       - { source: hbc, low: 12.0, high: 16.0 }
+  cohumulone:
+    unit: percent_of_alpha
+    observations:
+      - { source: ychr, low: 20.0, high: 24.0 }
   total_oil:
     unit: ml_per_100g
     observations:
@@ -54,6 +58,7 @@ analytics:
   beta_acid:
     unit: percent
     observations:
+      - { source: ychr, low: 5.5, high: 7.5 }
       - { source: barthhaas, low: 4.0, high: 6.5, note: Range over the last 4 crop years. }
 oils:
   myrcene:

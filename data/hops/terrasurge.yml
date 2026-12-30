@@ -44,6 +44,10 @@ analytics:
     observations:
       - { source: ychr, low: 16.4, high: 22.4 }
       - { source: hbc, low: 16.0, high: 22.0 }
+  cohumulone:
+    unit: percent_of_alpha
+    observations:
+      - { source: ychr, low: 29.0, high: 30.0 }
   beta_acid:
     unit: percent
     observations:

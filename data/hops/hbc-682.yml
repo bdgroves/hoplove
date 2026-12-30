@@ -48,6 +48,10 @@ analytics:
       - { source: ychr, low: 16.0, high: 21.0 }
       - { source: barthhaas, low: 13.2, high: 18.5, note: Range over the last 4 crop years. }
       - { source: hbc, low: 14.0, high: 23.0 }
+  cohumulone:
+    unit: percent_of_alpha
+    observations:
+      - { source: ychr, low: 26.0, high: 32.0 }
   beta_acid:
     unit: percent
     observations:

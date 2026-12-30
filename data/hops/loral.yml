@@ -60,6 +60,7 @@ analytics:
   total_oil:
     unit: ml_per_100g
     observations:
+      - { source: ychr, low: 1.0, high: 3.0 }
       - { source: hbc, low: 1.8, high: 2.9 }
 oils:
   myrcene:
