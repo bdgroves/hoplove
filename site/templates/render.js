@@ -112,7 +112,7 @@ export const footer = (base, meta) => `
     <code>data/hops/</code>, and the same build that made this page wrote
     <code>${base}api/v1/hops.json</code> — free, no key, no rate limit.</p>
     <p>Built ${esc(meta.built)} from ${meta.count} cultivar records.
-    Data under CC BY 4.0, code under MIT.
+    The compilation is CC BY 4.0 and the code is MIT. The source figures belong to the breeders and growers credited on each hop.
     <a href="https://github.com/bdgroves/hoplove">Source and corrections on GitHub</a>.
     Not affiliated with any hop breeder or farm; variety names are the
     marks of their owners.</p>
@@ -157,7 +157,7 @@ export function renderIndex({ hops, taxonomy, meta, beerCount = 0 }) {
     <h1 class="wordmark">Hop<span>Love</span></h1></div>
     <p class="standfirst">Look at a can, know the hops. Pick a Pacific Northwest
     beer — or snap a picture of one — and see what each hop smells like, how hard
-    it bitters and where it was grown. Every number is a citation, not a claim.
+    it bitters and where it was grown. Every number is tied to a source, and the page says so when only one source has it.
     <a class="hero-about" href="about/">About HopLove →</a></p>
     <ul class="tiles">
       ${FEATURES.filter((f) => f.key !== 'hops').map((f) => `<li><a href="${f.href}"><span class="tile-icon" aria-hidden="true">${f.icon}</span><b>${f.label}</b><span>${f.blurb}</span></a></li>`).join('\n      ')}

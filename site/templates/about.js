@@ -93,7 +93,7 @@ export function renderAbout({ meta, stats }) {
       <a href="mailto:contact@brooksgroves.com">email Brooks</a>. Say which beer or hop, and what you saw.</dd>
       <dt>Can I use the data?</dt>
       <dd>Yes. It's free: <a href="${base}api/v1/hops.json">every hop</a> and <a href="${base}api/v1/beers.json">every beer</a>
-      as JSON, no key, under CC BY 4.0. Just say where you got it.</dd>
+      as JSON, no key. The compilation and HopLove&rsquo;s own fields are CC BY 4.0, so just say where you got it. The underlying figures and the scraps of brewery copy belong to the growers, breeders and breweries listed on each page, so check with them before you republish those.</dd>
     </dl>
   </section>
 
