@@ -47,7 +47,7 @@ beers:
     abv: 5.2
     hops_as_written: A collaboration focused on connecting women in beer with women on hop farms. Fresh, wet Perault Farms Mosaic with freshly kilned Gooding Farms Idaho Gem, CLS Zappa, Van Horn Citra, and Haas Loral.
     hops:
-      - { hop: mosaic, name: Mosaic, fresh: true, farm: Perault Farms, as_written: Mosaic }
+      - { hop: mosaic, name: Mosaic, fresh: true, farm: Perrault Farms, as_written: Mosaic }
       - { hop: idaho-gem, name: Idaho Gem, farm: Gooding Farms, as_written: Idaho Gem }
       - { hop: zappa, name: Zappa, as_written: Zappa }
       - { hop: citra, name: Citra, farm: Van Horn Farms, as_written: Citra }

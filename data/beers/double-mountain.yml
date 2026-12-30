@@ -143,7 +143,7 @@ beers:
     abv: 4.7
     hops_as_written: Oregon Tettnang from Gosche Farms
     hops:
-      - { hop: tettnang, name: Tettnanger, farm: Gosche Farms, as_written: Tettnang }
+      - { hop: tettnang, name: Tettnanger, farm: Goschie Farms, as_written: Tettnang }
   - slug: peche-cuvee
     name: Pêche Cuvée
     url: https://doublemountainbrewery.com/beer/peche-cuvee/

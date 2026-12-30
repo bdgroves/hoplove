@@ -657,7 +657,7 @@ beers:
     hops_as_written: ' Death By Wetness IPA DDH West Coast Wet Hop IPA | 7.1% ABV | 65 IBU Oh hey quick easy question, um, DO YOU WANT TO KILL YOUR PALATE?! Like, just MURDER THE SHIT OUT OF your circumvallate, fungiform, and foliate papillae!? And just DESTROY THE FUCK OUT OF your olfactory receptors? WE THOUGHT SO. And thus, we combined wet whole cone Simcoe from Coleman’s Mt. Angel farm and wet whole cone Strata ...'
     hops:
       - { hop: simcoe, name: Simcoe, as_written: Simcoe }
-      - { hop: strata, name: Strata, farm: Goschie Farm, as_written: Strata }
+      - { hop: strata, name: Strata, farm: Goschie Farms, as_written: Strata }
   - slug: dirty-forest-hippie-vibes-ipa
     name: Dirty Forest Hippie Vibes IPA
     url: https://www.cloudburstbrew.com/beer/dirty-forest-hippie-vibes-ipa/
@@ -3354,7 +3354,7 @@ beers:
     abv: 6.66
     hops_as_written: ' Wet Wired Wet Hop IPA | 6.66% ABV | 67 IBU SURPRISE! Did we just save the best for last? That’s for you to decide, you alien loving wet hop weirdos. This year’s batch utilizes a simple malt bill – 2 Row and Pils – before we loaded it up with 28#/bbl of FRESH WET GREEN MOSAIC from Perrault Farm. So yeah, we just have one question for you: ARE YOU AFRAID OF THE WET? '
     hops:
-      - { hop: mosaic, name: Mosaic, farm: Perrault Farm, as_written: MOSAIC }
+      - { hop: mosaic, name: Mosaic, farm: Perrault Farms, as_written: MOSAIC }
   - slug: wetabout-us
     name: Wetabout Us?
     url: https://www.cloudburstbrew.com/beer/wetabout-us/
@@ -3398,7 +3398,7 @@ beers:
     abv: 6.66
     hops_as_written: ' wetwired Wet Hop IPA | 6.66% ABV | 69 IBU SURPRISE! Did we just save the best for last? That’s for you to decide, you alien loving wet hop weirdos. This year’s batch utilizes a simple malt bill – 2 Row and Pils – before we loaded it up with 28#/bbl of FRESH WET GREEN MOSAIC from Perrault Farm. So yeah, we just have one question for you: ARE YOU AFRAID OF THE WET? '
     hops:
-      - { hop: mosaic, name: Mosaic, farm: Perrault Farm, as_written: MOSAIC }
+      - { hop: mosaic, name: Mosaic, farm: Perrault Farms, as_written: MOSAIC }
   - slug: whatever-you-want
     name: Whatever You Want
     url: https://www.cloudburstbrew.com/beer/whatever-you-want/

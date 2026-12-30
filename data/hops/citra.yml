@@ -29,19 +29,19 @@ analytics:
     unit: percent
     observations:
       - { source: usda-nass-2022, typical: 12.4, crop_year: 2022 }
-      - { source: ychr, low: 11.0, high: 13.0 }
+      - { source: ychr, low: 10.0, high: 16.0 }
       - { source: barthhaas, low: 11.0, high: 14.3, note: Range over the last 4 crop years. }
       - { source: hbc, low: 11.0, high: 13.0 }
       - { source: crosby, low: 11.0, high: 14.3 }
   beta_acid:
     unit: percent
-    observations: [{ source: ychr, low: 3.5, high: 4.5 }, { source: barthhaas, low: 2.7, high: 4.5, note: Range over the last 4 crop years. }, { source: hbc, low: 3.5, high: 4.5 }, { source: crosby, low: 2.7, high: 4.5 }]
+    observations: [{ source: ychr, low: 3.0, high: 4.5 }, { source: barthhaas, low: 2.7, high: 4.5, note: Range over the last 4 crop years. }, { source: hbc, low: 3.5, high: 4.5 }, { source: crosby, low: 2.7, high: 4.5 }]
   cohumulone:
     unit: percent_of_alpha
-    observations: [{ source: ychr, low: 22.0, high: 24.0 }, { source: hbc, low: 22.0, high: 24.0 }]
+    observations: [{ source: ychr, low: 20.0, high: 24.0 }, { source: hbc, low: 22.0, high: 24.0 }]
   total_oil:
     unit: ml_per_100g
-    observations: [{ source: ychr, low: 2.2, high: 2.8 }, { source: hbc, low: 2.2, high: 2.8 }]
+    observations: [{ source: ychr, low: 1.0, high: 3.0 }, { source: hbc, low: 2.2, high: 2.8 }]
   alpha_retention_6mo_20c:
     unit: percent
     observations:

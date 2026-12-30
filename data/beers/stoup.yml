@@ -1635,7 +1635,7 @@ beers:
     abv: 6.2
     hops_as_written: 'Multiplayer Guild IPA ABV: 6.20 IBU: 49.00 SRM: 3.00 Categories: Hop Driven, IPA, Northwest Over the last year and counting, Washington breweries set off on an adventure of trials and challenges that threaten a once vibrant and thriving local industry and unite to keep their communities healthy while shielding fellow breweries from the jaws of defeat. In the spirit of the WA brewing community, ...'
     hops:
-      - { hop: amarillo, name: Amarillo, farm: Crosby Hop Farms, as_written: Amarillo }
+      - { hop: amarillo, name: Amarillo, farm: Crosby Hop Farm, as_written: Amarillo }
   - slug: my-own-private-ipa
     name: My Own Private IPA
     url: https://www.stoupbrewing.com/beer/my-own-private-ipa-194.html
