@@ -109,6 +109,7 @@ async function handleAnthropic(request, env, cors) {
         ...(body.system ? { system: body.system } : {}),
         messages: body.messages,
         ...(body.model === 'claude-sonnet-5' ? {} : { output_config: { effort: 'low' } }),
+        ...linkTool(body.recipe_url),
       }),
     });
     const text = await upstream.text();
@@ -510,6 +511,20 @@ const cors = (origin) => ({
 const json = (data, status, origin) =>
   new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json', ...cors(origin) } });
 
+// Recipe links: the caller only names the page. The tool is built here, one read on that
+// one site, so the key can't be used to browse anything else.
+const LINKS_PER_DAY = 20;
+const linkHost = (u) => {
+  try {
+    const x = new URL(u);
+    return String(u).length <= 250 && x.protocol === 'https:' && !x.port && !x.username && /[.][a-z]{2,}$/i.test(x.hostname) ? x.hostname.replace(/^www[.]/, '') : '';
+  } catch {
+    return '';
+  }
+};
+const linkTool = (u) =>
+  linkHost(u) ? { tools: [{ type: 'web_fetch_20250910', name: 'web_fetch', max_uses: 1, allowed_domains: [linkHost(u)], max_content_tokens: 30000 }] } : {};
+
 async function count(env, key, limit) {
   // KV is eventually consistent, so this is a soft ceiling -- plenty for a
   // side project. Keys expire after two days on their own.
@@ -555,6 +570,8 @@ async function guardClaude(request, env) {
   const day = new Date().toISOString().slice(0, 10);
   const who = request.headers.get('CF-Connecting-IP') || 'unknown';
   if (!(await count(env, `v:${day}:${who}`, PER_VISITOR_PER_DAY))) return json({ error: 'that’s the limit for today — try again tomorrow' }, 429, origin);
+  if (body.recipe_url && !linkHost(body.recipe_url)) return json({ error: 'that link doesn’t look right' }, 400, origin);
+  if (body.recipe_url && !(await count(env, `r:${day}`, LINKS_PER_DAY))) return json({ error: 'that’s the limit for links today, so paste the text instead' }, 429, origin);
   if (!(await count(env, `d:${day}`, PER_DAY))) return json({ error: 'HopLove’s reader is resting for today — try again tomorrow' }, 429, origin);
   return null;
 }
