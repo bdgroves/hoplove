@@ -7,7 +7,7 @@ import { makeRater, isMe, save, oneTap } from './rate.js';
 const WORKER_URL = 'https://brooks-anthropic-proxy.bdgroves1970.workers.dev';
 // Fastest first; if the Worker or the model turns it down, or the answer
 // doesn't parse, the next one tries.
-const MODELS = ['claude-sonnet-5', 'claude-opus-4-5'];
+const MODELS = ['claude-sonnet-5', 'claude-sonnet-5-6'];
 const REPO = 'bdgroves/hoplove';
 const $ = (s) => document.querySelector(s);
 

@@ -104,11 +104,11 @@ async function handleAnthropic(request, env, cors) {
       },
       // Send only the fields the pages use -- nothing else the caller adds.
       body: JSON.stringify({
-        model: body.model,
-        max_tokens: body.max_tokens,
+        model: body.model === 'claude-opus-4-5' ? 'claude-sonnet-5-6' : body.model,
+        max_tokens: body.max_tokens + (body.model === 'claude-sonnet-5' ? 0 : 1024), // Sonnet 5.6's thinking counts
         ...(body.system ? { system: body.system } : {}),
         messages: body.messages,
-        ...(typeof body.temperature === 'number' ? { temperature: body.temperature } : {}),
+        ...(body.model === 'claude-sonnet-5' ? {} : { output_config: { effort: 'low' } }),
       }),
     });
     const text = await upstream.text();
@@ -489,9 +489,9 @@ async function handleUpdateRecipe(request, env, cors) {
 
 const ORIGINS = ['https://brooksgroves.com', 'https://www.brooksgroves.com', 'https://bdgroves.github.io'];
 // Only the models the tools use: HopLove's scan page tries Sonnet 5 then
-// Opus 4.5; the Recipe Extractor uses Opus 4.5. Add one here if a page
-// switches models. (Fable and the newest Opus cost far more per token.)
-const MODELS = ['claude-sonnet-5', 'claude-opus-4-5'];
+// Sonnet 5.6; the Recipe Extractor uses Sonnet 5.6. Add one here if a page
+// switches models. (Opus 4.5 retires Jan 22, 2027, so it gets Sonnet 5.6.)
+const MODELS = ['claude-sonnet-5', 'claude-sonnet-5-6', 'claude-opus-4-5'];
 const MAX_TEXT = 40000; // characters of text per request (the extractor sends ~15,000)
 const MAX_IMAGES = 4; // photos per request
 const MAX_MESSAGES = 6;
