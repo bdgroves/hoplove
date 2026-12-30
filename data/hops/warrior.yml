@@ -42,19 +42,19 @@ analytics:
   alpha_acid:
     unit: percent
     observations:
-      - { source: ychr, low: 15.0, high: 18.0 }
+      - { source: ychr, low: 13.0, high: 18.0 }
   beta_acid:
     unit: percent
     observations:
-      - { source: ychr, low: 4.3, high: 5.3 }
+      - { source: ychr, low: 4.0, high: 6.0 }
   cohumulone:
     unit: percent_of_alpha
     observations:
-      - { source: ychr, low: 22.0, high: 26.0 }
+      - { source: ychr, low: 23.0, high: 28.0 }
   total_oil:
     unit: ml_per_100g
     observations:
-      - { source: ychr, low: 1.3, high: 1.7 }
+      - { source: ychr, low: 1.0, high: 2.5 }
   alpha_retention_6mo_20c:
     unit: percent
     observations:

@@ -42,7 +42,7 @@ analytics:
   alpha_acid:
     unit: percent
     observations:
-      - { source: ychr, low: 5.5, high: 9.5 }
+      - { source: ychr, low: 6.5, high: 9.5 }
   beta_acid:
     unit: percent
     observations:
@@ -50,11 +50,11 @@ analytics:
   cohumulone:
     unit: percent_of_alpha
     observations:
-      - { source: ychr, low: 24.0, high: 29.0 }
+      - { source: ychr, low: 26.0, high: 30.0 }
   total_oil:
     unit: ml_per_100g
     observations:
-      - { source: ychr, low: 1.4, high: 1.6 }
+      - { source: ychr, low: 0.6, high: 2.0 }
 oils:
   myrcene:
     unit: percent_of_total_oil

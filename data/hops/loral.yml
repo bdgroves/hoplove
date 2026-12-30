@@ -43,18 +43,18 @@ analytics:
   cohumulone:
     unit: percent_of_alpha
     observations:
-      - { source: ychr, low: 21.0, high: 24.0 }
+      - { source: ychr, low: 21.0, high: 25.0 }
       - { source: hbc, low: 21.0, high: 24.0 }
   alpha_acid:
     unit: percent
     observations:
-      - { source: ychr, low: 11.3, high: 12.2 }
+      - { source: ychr, low: 10.0, high: 13.0 }
       - { source: barthhaas, low: 9.7, high: 15.0, note: Range over the last 4 crop years. }
       - { source: hbc, low: 11.3, high: 12.2 }
   beta_acid:
     unit: percent
     observations:
-      - { source: ychr, low: 4.0, high: 5.4 }
+      - { source: ychr, low: 4.5, high: 6.5 }
       - { source: barthhaas, low: 4.0, high: 6.5, note: Range over the last 4 crop years. }
       - { source: hbc, low: 4.9, high: 5.3 }
   total_oil:

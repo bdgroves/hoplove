@@ -24,16 +24,16 @@ aroma:
 analytics:
   alpha_acid:
     unit: percent
-    observations: [{ source: ychr, low: 12.0, high: 14.0 }, { source: crosby, low: 10.0, high: 16.0 }]
+    observations: [{ source: ychr, low: 10.0, high: 16.0 }, { source: crosby, low: 10.0, high: 16.0 }]
   beta_acid:
     unit: percent
-    observations: [{ source: ychr, low: 4.0, high: 5.0 }, { source: crosby, low: 3.5, high: 5.5 }]
+    observations: [{ source: ychr, low: 3.5, high: 5.5 }, { source: crosby, low: 3.5, high: 5.5 }]
   cohumulone:
     unit: percent_of_alpha
-    observations: [{ source: ychr, low: 15.0, high: 20.0 }]
+    observations: [{ source: ychr, low: 17.0, high: 21.0 }]
   total_oil:
     unit: ml_per_100g
-    observations: [{ source: ychr, low: 2.0, high: 2.5 }, { source: crosby, low: 0.5, high: 3.0 }]
+    observations: [{ source: ychr, low: 0.5, high: 3.0 }, { source: crosby, low: 0.5, high: 3.0 }]
 oils:
   myrcene:
     unit: percent_of_total_oil
