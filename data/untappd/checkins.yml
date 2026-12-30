@@ -1,5 +1,13 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1625623836
+    date: '2026-12-30'
+    beer: Powder Tracks 2026
+    brewery: Stoup Brewing
+    venue: Western State Hospital
+    comment: Nice 2026 Winter Warmer!  Time to make some tracks!! 💯⛷️⛷️⛷️
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2026_12_30/72aa857116330523f1d7349c632e07bd_c_1625623836_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1625623836
   - id: 1625097390
     date: '2026-12-27'
     beer: Seapine Ten Pines
