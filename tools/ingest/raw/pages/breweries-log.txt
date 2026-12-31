@@ -13,13 +13,13 @@ cloudburst: 450 beer page(s)
 reubens: 463 beer page(s)
 fremont: 0 beer page(s)
 aslan: 103 beer page(s)
-georgetown: 16 beer page(s)
+georgetown: 112 beer page(s)
 stoup: 519 beer page(s)
 bale-breaker: 16 beer page(s)
 structures: 18 beer page(s)
 block-15: 0 beer page(s)
 pelican: 23 beer page(s)
-great-notion: 0 beer page(s)
+great-notion: 35 beer page(s)
 fast-fashion: 0 beer page(s)
 triceratops: 0 beer page(s)
 single-hill: 0 beer page(s)
@@ -74,45 +74,45 @@ ok   https://indiehops.com/hops/sterling -> raw/pages/indiehops.com/hops_sterlin
 ok   https://indiehops.com/hops/us-tettnanger -> raw/pages/indiehops.com/hops_us-tettnanger.html (89135 bytes)
 ok   https://indiehops.com/hops/willamette -> raw/pages/indiehops.com/hops_willamette.html (82387 bytes)
 FAIL https://charlesfaram.com/hop-oracle/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/
-ok   https://charlesfaram.com/hop-oracle/pekko-hop/ -> raw/pages/charlesfaram.com/hop-oracle_pekko-hop.html (425313 bytes)
-ok   https://charlesfaram.com/hop-oracle/jarrylo/ -> raw/pages/charlesfaram.com/hop-oracle_jarrylo.html (426588 bytes)
-ok   https://charlesfaram.com/hop-oracle/idaho-gem-hop/ -> raw/pages/charlesfaram.com/hop-oracle_idaho-gem-hop.html (428269 bytes)
-ok   https://charlesfaram.com/hop-oracle/triumph/ -> raw/pages/charlesfaram.com/hop-oracle_triumph.html (425841 bytes)
-ok   https://charlesfaram.com/hop-oracle/vista/ -> raw/pages/charlesfaram.com/hop-oracle_vista.html (427854 bytes)
+ok   https://charlesfaram.com/hop-oracle/pekko-hop/ -> raw/pages/charlesfaram.com/hop-oracle_pekko-hop.html (425429 bytes)
+ok   https://charlesfaram.com/hop-oracle/jarrylo/ -> raw/pages/charlesfaram.com/hop-oracle_jarrylo.html (426704 bytes)
+ok   https://charlesfaram.com/hop-oracle/idaho-gem-hop/ -> raw/pages/charlesfaram.com/hop-oracle_idaho-gem-hop.html (428385 bytes)
+ok   https://charlesfaram.com/hop-oracle/triumph/ -> raw/pages/charlesfaram.com/hop-oracle_triumph.html (425957 bytes)
+ok   https://charlesfaram.com/hop-oracle/vista/ -> raw/pages/charlesfaram.com/hop-oracle_vista.html (427970 bytes)
 FAIL https://charlesfaram.com/hop-oracle/ultra/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ultra/
 FAIL https://charlesfaram.com/hop-oracle/newport/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/newport/
 FAIL https://charlesfaram.com/hop-oracle/teamaker/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/teamaker/
 FAIL https://charlesfaram.com/hop-oracle/mackinac/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/mackinac/
 FAIL https://charlesfaram.com/hop-oracle/alora/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/alora/
 FAIL https://charlesfaram.com/hop-oracle/denali/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/denali/
-ok   https://charlesfaram.com/hop-oracle/zappa/ -> raw/pages/charlesfaram.com/hop-oracle_zappa.html (425463 bytes)
-ok   https://charlesfaram.com/hop-oracle/elani/ -> raw/pages/charlesfaram.com/hop-oracle_elani.html (427133 bytes)
+ok   https://charlesfaram.com/hop-oracle/zappa/ -> raw/pages/charlesfaram.com/hop-oracle_zappa.html (425579 bytes)
+ok   https://charlesfaram.com/hop-oracle/elani/ -> raw/pages/charlesfaram.com/hop-oracle_elani.html (427249 bytes)
 FAIL https://charlesfaram.com/hop-oracle/meridian/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/meridian/
 FAIL https://charlesfaram.com/hop-oracle/strata/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/strata/
 ok   https://www.johnihaas.com/wp-content/uploads/2020/09/Haas_HopSpecSheets-IdahoGem_110520.pdf -> raw/pages/johnihaas.com/wp-content_uploads_2020_09_Haas_HopSpecSheets-IdahoGem_110520.pdf (40057 bytes)
 ok   https://yakhops.com/elani/ -> raw/pages/yakhops.com/elani.html (110728 bytes)
 ok   https://neomexicanus.com/wp-content/uploads/2024/10/Zappa-Hops_2022-Fact-Sheet_final_web-1.pdf -> raw/pages/neomexicanus.com/wp-content_uploads_2024_10_Zappa-Hops_2022-Fact-Sheet_final_web-1.pdf (1707352 bytes)
-FAIL https://nzhops.co.nz/collections/new-zealand-hops/products.json?limit=250: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/collections/new-zealand-hops/products.json?limit=250
-FAIL https://nzhops.co.nz/products/superdelic: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/superdelic
-FAIL https://nzhops.co.nz/products/nectaron: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/nectaron
-FAIL https://nzhops.co.nz/products/nelson-sauvin: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/nelson-sauvin
-FAIL https://nzhops.co.nz/products/motueka: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/motueka
-FAIL https://nzhops.co.nz/products/riwaka™: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/riwaka%E2%84%A2
-FAIL https://nzhops.co.nz/products/wai-iti: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/wai-iti
-FAIL https://nzhops.co.nz/products/rakau: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/rakau
-FAIL https://nzhops.co.nz/products/moutere™: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/moutere%E2%84%A2
-FAIL https://nzhops.co.nz/products/waimea: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/waimea
-FAIL https://nzhops.co.nz/products/wakatu-1: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/wakatu-1
-ok   https://nzhops.co.nz/products/kohatu -> raw/pages/nzhops.co.nz/products_kohatu.html (95973 bytes)
-FAIL https://nzhops.co.nz/products/taiheke: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/taiheke
-FAIL https://nzhops.co.nz/products/pacifica: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/pacifica
-FAIL https://nzhops.co.nz/products/pacific-gem: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/pacific-gem
-FAIL https://nzhops.co.nz/products/southern-cross: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/southern-cross
-FAIL https://nzhops.co.nz/products/pacific-jade: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/pacific-jade
-FAIL https://nzhops.co.nz/products/green-bullet: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/green-bullet
-FAIL https://nzhops.co.nz/products/dr-rudi: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/dr-rudi
-FAIL https://nzhops.co.nz/products/fuggle-nz: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/fuggle-nz
-FAIL https://nzhops.co.nz/products/nz-chinoook: 429 Client Error: Too Many Requests for url: https://nzhops.co.nz/products/nz-chinoook
+FAIL https://nzhops.co.nz/collections/new-zealand-hops/products.json?limit=250: 403 Client Error: Forbidden for url: https://nzhops.co.nz/collections/new-zealand-hops/products.json?limit=250
+FAIL https://nzhops.co.nz/products/superdelic: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/superdelic
+FAIL https://nzhops.co.nz/products/nectaron: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/nectaron
+FAIL https://nzhops.co.nz/products/nelson-sauvin: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/nelson-sauvin
+FAIL https://nzhops.co.nz/products/motueka: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/motueka
+FAIL https://nzhops.co.nz/products/riwaka™: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/riwaka%E2%84%A2
+FAIL https://nzhops.co.nz/products/wai-iti: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/wai-iti
+FAIL https://nzhops.co.nz/products/rakau: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/rakau
+FAIL https://nzhops.co.nz/products/moutere™: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/moutere%E2%84%A2
+FAIL https://nzhops.co.nz/products/waimea: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/waimea
+FAIL https://nzhops.co.nz/products/wakatu-1: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/wakatu-1
+FAIL https://nzhops.co.nz/products/kohatu: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/kohatu
+FAIL https://nzhops.co.nz/products/taiheke: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/taiheke
+FAIL https://nzhops.co.nz/products/pacifica: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/pacifica
+FAIL https://nzhops.co.nz/products/pacific-gem: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/pacific-gem
+FAIL https://nzhops.co.nz/products/southern-cross: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/southern-cross
+FAIL https://nzhops.co.nz/products/pacific-jade: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/pacific-jade
+FAIL https://nzhops.co.nz/products/green-bullet: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/green-bullet
+FAIL https://nzhops.co.nz/products/dr-rudi: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/dr-rudi
+FAIL https://nzhops.co.nz/products/fuggle-nz: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/fuggle-nz
+FAIL https://nzhops.co.nz/products/nz-chinoook: 403 Client Error: Forbidden for url: https://nzhops.co.nz/products/nz-chinoook
 ok   https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Dr_Rudi_NZ_Hops_Ltd_Variety_Sheet.pdf -> raw/pages/cdn.shopify.com/s_files_1_0378_6630_7719_files_Dr_Rudi_NZ_Hops_Ltd_Variety_Sheet.pdf (8244573 bytes)
 ok   https://cdn.shopify.com/s/files/1/0378/6630/7719/files/NZ_Fuggle_NZ_Hops_Ltd_Variety_Sheet.pdf -> raw/pages/cdn.shopify.com/s_files_1_0378_6630_7719_files_NZ_Fuggle_NZ_Hops_Ltd_Variety_Sheet.pdf (5671749 bytes)
 ok   https://cdn.shopify.com/s/files/1/0378/6630/7719/files/Green_Bullet_NZ_Hops_Ltd_Variety_Sheet.pdf -> raw/pages/cdn.shopify.com/s_files_1_0378_6630_7719_files_Green_Bullet_NZ_Hops_Ltd_Variety_Sheet.pdf (4043281 bytes)
@@ -188,110 +188,110 @@ ok   https://www.crosbyhops.com/hops/varieties/wai-iti -> raw/pages/crosbyhops.c
 ok   https://www.crosbyhops.com/hops/varieties/waimea -> raw/pages/crosbyhops.com/hops_varieties_waimea.html (242861 bytes)
 ok   https://www.crosbyhops.com/hops/varieties/willamette -> raw/pages/crosbyhops.com/hops_varieties_willamette.html (243436 bytes)
 ok   https://www.crosbyhops.com/hops/varieties/zappa -> raw/pages/crosbyhops.com/hops_varieties_zappa.html (242982 bytes)
-ok   https://www.fremontbrewing.com/taplist -> raw/pages/fremontbrewing.com/taplist.html (152669 bytes)
-FAIL https://yakimavalleyhops.com/products/hbc-630-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/hbc-630-hops
-FAIL https://yakimavalleyhops.com/products/zumo-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/zumo-hops
-FAIL https://yakimavalleyhops.com/products/hbc-1134-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/hbc-1134-hops
-FAIL https://hopalliance.com/products/peacharine-hops-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/peacharine-hops-2025
+ok   https://www.fremontbrewing.com/taplist -> raw/pages/fremontbrewing.com/taplist.html (152443 bytes)
+FAIL https://yakimavalleyhops.com/products/hbc-630-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/hbc-630-hops
+FAIL https://yakimavalleyhops.com/products/zumo-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/zumo-hops
+FAIL https://yakimavalleyhops.com/products/hbc-1134-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/hbc-1134-hops
+FAIL https://hopalliance.com/products/peacharine-hops-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/peacharine-hops-2025
 ok   https://www.johnihaas.com/wp-content/uploads/2022/01/MiniSpecSheets-HBC638.pdf -> raw/pages/johnihaas.com/wp-content_uploads_2022_01_MiniSpecSheets-HBC638.pdf (40057 bytes)
-FAIL https://yakimavalleyhops.com/products/hbc-638-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/hbc-638-hops
+FAIL https://yakimavalleyhops.com/products/hbc-638-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/hbc-638-hops
 ok   https://www.johnihaas.com/wp-content/uploads/2020/09/Haas_HopSpecSheets-HBC522_091520.pdf -> raw/pages/johnihaas.com/wp-content_uploads_2020_09_Haas_HopSpecSheets-HBC522_091520.pdf (45198 bytes)
-FAIL https://yakimavalleyhops.com/products/medusa-hop-pellets: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/medusa-hop-pellets
-FAIL https://yakimavalleyhops.com/products/anchovy-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/anchovy-hops
-ok   https://patents.google.com/patent/USPP34982 -> raw/pages/patents.google.com/patent_USPP34982.html (74777 bytes)
-ok   https://charlesfaram.com/hop-oracle/barbe-rouge/ -> raw/pages/charlesfaram.com/hop-oracle_barbe-rouge.html (429541 bytes)
+FAIL https://yakimavalleyhops.com/products/medusa-hop-pellets: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/medusa-hop-pellets
+FAIL https://yakimavalleyhops.com/products/anchovy-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/anchovy-hops
+FAIL https://patents.google.com/patent/USPP34982: 503 Server Error: Service Unavailable for url: https://patents.google.com/patent/USPP34982
+ok   https://charlesfaram.com/hop-oracle/barbe-rouge/ -> raw/pages/charlesfaram.com/hop-oracle_barbe-rouge.html (429657 bytes)
 FAIL https://charlesfaram.com/hop-oracle/barbe-rouge-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/barbe-rouge-hop/
-FAIL https://yakimavalleyhops.com/products/barbe-rouge-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/barbe-rouge-hops
+FAIL https://yakimavalleyhops.com/products/barbe-rouge-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/barbe-rouge-hops
 FAIL https://charlesfaram.com/hop-oracle/bohemie/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/bohemie/
 FAIL https://charlesfaram.com/hop-oracle/bohemie-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/bohemie-hop/
-FAIL https://yakimavalleyhops.com/products/bohemie-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/bohemie-hops
+FAIL https://yakimavalleyhops.com/products/bohemie-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/bohemie-hops
 FAIL https://charlesfaram.com/hop-oracle/flint/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/flint/
 FAIL https://charlesfaram.com/hop-oracle/flint-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/flint-hop/
-FAIL https://yakimavalleyhops.com/products/flint-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/flint-hops
-ok   https://charlesfaram.com/hop-oracle/godiva/ -> raw/pages/charlesfaram.com/hop-oracle_godiva.html (427323 bytes)
-ok   https://charlesfaram.com/hop-oracle/godiva-hop/ -> raw/pages/charlesfaram.com/hop-oracle_godiva-hop.html (427323 bytes)
-FAIL https://yakimavalleyhops.com/products/godiva-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/godiva-hops
-ok   https://charlesfaram.com/hop-oracle/harlequin/ -> raw/pages/charlesfaram.com/hop-oracle_harlequin.html (428343 bytes)
+FAIL https://yakimavalleyhops.com/products/flint-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/flint-hops
+ok   https://charlesfaram.com/hop-oracle/godiva/ -> raw/pages/charlesfaram.com/hop-oracle_godiva.html (427439 bytes)
+ok   https://charlesfaram.com/hop-oracle/godiva-hop/ -> raw/pages/charlesfaram.com/hop-oracle_godiva-hop.html (427439 bytes)
+FAIL https://yakimavalleyhops.com/products/godiva-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/godiva-hops
+ok   https://charlesfaram.com/hop-oracle/harlequin/ -> raw/pages/charlesfaram.com/hop-oracle_harlequin.html (428459 bytes)
 FAIL https://charlesfaram.com/hop-oracle/harlequin-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/harlequin-hop/
-FAIL https://yakimavalleyhops.com/products/harlequin-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/harlequin-hops
+FAIL https://yakimavalleyhops.com/products/harlequin-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/harlequin-hops
 FAIL https://charlesfaram.com/hop-oracle/ibuki/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ibuki/
 FAIL https://charlesfaram.com/hop-oracle/ibuki-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ibuki-hop/
-FAIL https://yakimavalleyhops.com/products/ibuki-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/ibuki-hops
-ok   https://charlesfaram.com/hop-oracle/jester/ -> raw/pages/charlesfaram.com/hop-oracle_jester.html (428233 bytes)
+FAIL https://yakimavalleyhops.com/products/ibuki-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/ibuki-hops
+ok   https://charlesfaram.com/hop-oracle/jester/ -> raw/pages/charlesfaram.com/hop-oracle_jester.html (428349 bytes)
 FAIL https://charlesfaram.com/hop-oracle/jester-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/jester-hop/
-FAIL https://yakimavalleyhops.com/products/jester-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/jester-hops
+FAIL https://yakimavalleyhops.com/products/jester-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/jester-hops
 FAIL https://charlesfaram.com/hop-oracle/mackinac/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/mackinac/
 FAIL https://charlesfaram.com/hop-oracle/mackinac-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/mackinac-hop/
-FAIL https://yakimavalleyhops.com/products/mackinac-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/mackinac-hops
-ok   https://charlesfaram.com/hop-oracle/mistral/ -> raw/pages/charlesfaram.com/hop-oracle_mistral.html (428674 bytes)
+FAIL https://yakimavalleyhops.com/products/mackinac-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/mackinac-hops
+ok   https://charlesfaram.com/hop-oracle/mistral/ -> raw/pages/charlesfaram.com/hop-oracle_mistral.html (428790 bytes)
 FAIL https://charlesfaram.com/hop-oracle/mistral-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/mistral-hop/
-FAIL https://yakimavalleyhops.com/products/mistral-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/mistral-hops
-ok   https://charlesfaram.com/hop-oracle/nectaron/ -> raw/pages/charlesfaram.com/hop-oracle_nectaron.html (428281 bytes)
+FAIL https://yakimavalleyhops.com/products/mistral-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/mistral-hops
+ok   https://charlesfaram.com/hop-oracle/nectaron/ -> raw/pages/charlesfaram.com/hop-oracle_nectaron.html (428397 bytes)
 FAIL https://charlesfaram.com/hop-oracle/nectaron-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/nectaron-hop/
-FAIL https://yakimavalleyhops.com/products/nectaron-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/nectaron-hops
+FAIL https://yakimavalleyhops.com/products/nectaron-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/nectaron-hops
 FAIL https://charlesfaram.com/hop-oracle/newport/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/newport/
 FAIL https://charlesfaram.com/hop-oracle/newport-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/newport-hop/
-FAIL https://yakimavalleyhops.com/products/newport-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/newport-hops
-ok   https://charlesfaram.com/hop-oracle/olicana/ -> raw/pages/charlesfaram.com/hop-oracle_olicana.html (429014 bytes)
-ok   https://charlesfaram.com/hop-oracle/olicana-hop/ -> raw/pages/charlesfaram.com/hop-oracle_olicana-hop.html (429014 bytes)
-FAIL https://yakimavalleyhops.com/products/olicana-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/olicana-hops
+FAIL https://yakimavalleyhops.com/products/newport-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/newport-hops
+ok   https://charlesfaram.com/hop-oracle/olicana/ -> raw/pages/charlesfaram.com/hop-oracle_olicana.html (429130 bytes)
+ok   https://charlesfaram.com/hop-oracle/olicana-hop/ -> raw/pages/charlesfaram.com/hop-oracle_olicana-hop.html (429130 bytes)
+FAIL https://yakimavalleyhops.com/products/olicana-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/olicana-hops
 FAIL https://charlesfaram.com/hop-oracle/rubin/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/rubin/
 FAIL https://charlesfaram.com/hop-oracle/rubin-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/rubin-hop/
-FAIL https://yakimavalleyhops.com/products/rubin-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/rubin-hops
+FAIL https://yakimavalleyhops.com/products/rubin-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/rubin-hops
 FAIL https://charlesfaram.com/hop-oracle/southern-passion/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/southern-passion/
 FAIL https://charlesfaram.com/hop-oracle/southern-passion-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/southern-passion-hop/
-FAIL https://yakimavalleyhops.com/products/southern-passion-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/southern-passion-hops
+FAIL https://yakimavalleyhops.com/products/southern-passion-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/southern-passion-hops
 FAIL https://charlesfaram.com/hop-oracle/styrian-cardinal/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/styrian-cardinal/
 FAIL https://charlesfaram.com/hop-oracle/styrian-cardinal-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/styrian-cardinal-hop/
-FAIL https://yakimavalleyhops.com/products/styrian-cardinal-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/styrian-cardinal-hops
+FAIL https://yakimavalleyhops.com/products/styrian-cardinal-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/styrian-cardinal-hops
 FAIL https://charlesfaram.com/hop-oracle/summer/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/summer/
 FAIL https://charlesfaram.com/hop-oracle/summer-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/summer-hop/
-FAIL https://yakimavalleyhops.com/products/summer-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/summer-hops
-ok   https://charlesfaram.com/hop-oracle/superdelic/ -> raw/pages/charlesfaram.com/hop-oracle_superdelic.html (426922 bytes)
+FAIL https://yakimavalleyhops.com/products/summer-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/summer-hops
+ok   https://charlesfaram.com/hop-oracle/superdelic/ -> raw/pages/charlesfaram.com/hop-oracle_superdelic.html (427038 bytes)
 FAIL https://charlesfaram.com/hop-oracle/superdelic-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/superdelic-hop/
-ok   https://yakimavalleyhops.com/products/superdelic-hops -> raw/pages/yakimavalleyhops.com/products_superdelic-hops.html (337330 bytes)
+FAIL https://yakimavalleyhops.com/products/superdelic-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/superdelic-hops
 FAIL https://charlesfaram.com/hop-oracle/teamaker/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/teamaker/
 FAIL https://charlesfaram.com/hop-oracle/teamaker-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/teamaker-hop/
-FAIL https://yakimavalleyhops.com/products/teamaker-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/teamaker-hops
+FAIL https://yakimavalleyhops.com/products/teamaker-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/teamaker-hops
 FAIL https://charlesfaram.com/hop-oracle/ultra/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ultra/
 FAIL https://charlesfaram.com/hop-oracle/ultra-hop/: 404 Client Error: Not Found for url: https://charlesfaram.com/hop-oracle/ultra-hop/
-FAIL https://yakimavalleyhops.com/products/ultra-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/ultra-hops
-FAIL https://hopalliance.com/products/mackinac-mi-hop-pellets-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/mackinac-mi-hop-pellets-2025
-FAIL https://yakimavalleyhops.com/products/southern-passion-pellet-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/southern-passion-pellet-hops
-ok   https://charlesfaram.com/uk/hop-oracle/cardinal/ -> raw/pages/charlesfaram.com/uk_hop-oracle_cardinal.html (482641 bytes)
-FAIL https://hopalliance.com/products/cardinal-sl-hop-pellets-2024: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/cardinal-sl-hop-pellets-2024
-ok   https://charlesfaram.com/uk/hop-oracle/archer/ -> raw/pages/charlesfaram.com/uk_hop-oracle_archer.html (484582 bytes)
-ok   https://charlesfaram.com/hop-oracle/bouclier/ -> raw/pages/charlesfaram.com/hop-oracle_bouclier.html (427939 bytes)
-ok   https://charlesfaram.com/uk/hop-oracle/emperor/ -> raw/pages/charlesfaram.com/uk_hop-oracle_emperor.html (482797 bytes)
-ok   https://charlesfaram.com/uk/hop-oracle/epic-hops/ -> raw/pages/charlesfaram.com/uk_hop-oracle_epic-hops.html (481534 bytes)
-ok   https://charlesfaram.com/uk/hop-oracle/ernest/ -> raw/pages/charlesfaram.com/uk_hop-oracle_ernest.html (483518 bytes)
-FAIL https://hopalliance.com/products/ernest-hops-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/ernest-hops-2025
-ok   https://charlesfaram.com/hop-oracle/mystic/ -> raw/pages/charlesfaram.com/hop-oracle_mystic.html (428336 bytes)
-ok   https://charlesfaram.com/ca/hop-oracle/opus/ -> raw/pages/charlesfaram.com/ca_hop-oracle_opus.html (420017 bytes)
-ok   https://charlesfaram.com/ca/hop-oracle/pilot/ -> raw/pages/charlesfaram.com/ca_hop-oracle_pilot.html (418075 bytes)
-ok   https://charlesfaram.com/ca/hop-oracle/pioneer/ -> raw/pages/charlesfaram.com/ca_hop-oracle_pioneer.html (419756 bytes)
-ok   https://charlesfaram.com/hop-oracle/keyworths-early/ -> raw/pages/charlesfaram.com/hop-oracle_keyworths-early.html (425314 bytes)
-ok   https://charlesfaram.com/hop-oracle/keyworths-mid-season/ -> raw/pages/charlesfaram.com/hop-oracle_keyworths-mid-season.html (426262 bytes)
-ok   https://charlesfaram.com/hop-oracle/most/ -> raw/pages/charlesfaram.com/hop-oracle_most.html (427610 bytes)
-FAIL https://yakimavalleyhops.com/products/most-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/most-hops
-ok   https://charlesfaram.com/hop-oracle/junga/ -> raw/pages/charlesfaram.com/hop-oracle_junga.html (427722 bytes)
-ok   https://charlesfaram.com/eu/hop-oracle/pulawski/ -> raw/pages/charlesfaram.com/eu_hop-oracle_pulawski.html (435363 bytes)
-ok   https://charlesfaram.com/hop-oracle/krpan/ -> raw/pages/charlesfaram.com/hop-oracle_krpan.html (426029 bytes)
-ok   https://charlesfaram.com/uk/hop-oracle/styrian-dragon/ -> raw/pages/charlesfaram.com/uk_hop-oracle_styrian-dragon.html (483942 bytes)
-ok   https://charlesfaram.com/ca/hop-oracle/styrian-eureka/ -> raw/pages/charlesfaram.com/ca_hop-oracle_styrian-eureka.html (419575 bytes)
-ok   https://charlesfaram.com/int/hop-oracle/styrian-kolibri/ -> raw/pages/charlesfaram.com/int_hop-oracle_styrian-kolibri.html (418997 bytes)
-ok   https://charlesfaram.com/hop-oracle/fox/ -> raw/pages/charlesfaram.com/hop-oracle_fox.html (424906 bytes)
-ok   https://charlesfaram.com/hop-oracle/karma-hop-variety/ -> raw/pages/charlesfaram.com/hop-oracle_karma-hop-variety.html (418825 bytes)
-FAIL https://hopalliance.com/products/karma-hops-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/karma-hops-2025
-FAIL https://hopalliance.com/products/bullion-hops-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/bullion-hops-2025
-FAIL https://hopalliance.com/products/celeste-hops-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/celeste-hops-2025
-FAIL https://hopalliance.com/products/bergamot-mi-hop-pellets-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/bergamot-mi-hop-pellets-2025
-FAIL https://hopalliance.com/products/copper-mi-hop-pellets-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/copper-mi-hop-pellets-2025
-FAIL https://hopalliance.com/products/emerald-spire-mi-hop-pellets-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/emerald-spire-mi-hop-pellets-2025
-FAIL https://hopalliance.com/products/hydra-mi-hop-pellets-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/hydra-mi-hop-pellets-2025
-FAIL https://hopalliance.com/products/paradigm-mi-hop-pellets-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/paradigm-mi-hop-pellets-2025
-FAIL https://hopalliance.com/products/erebus-hop-pellets-2025: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/erebus-hop-pellets-2025
-FAIL https://yakimavalleyhops.com/products/southern-tropic-hops: 429 Client Error: Too Many Requests for url: https://yakimavalleyhops.com/products/southern-tropic-hops
-FAIL https://hopalliance.com/products/samsquanch-hop-pellets-exclusive: 429 Client Error: Too Many Requests for url: https://hopalliance.com/products/samsquanch-hop-pellets-exclusive
+FAIL https://yakimavalleyhops.com/products/ultra-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/ultra-hops
+FAIL https://hopalliance.com/products/mackinac-mi-hop-pellets-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/mackinac-mi-hop-pellets-2025
+FAIL https://yakimavalleyhops.com/products/southern-passion-pellet-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/southern-passion-pellet-hops
+ok   https://charlesfaram.com/uk/hop-oracle/cardinal/ -> raw/pages/charlesfaram.com/uk_hop-oracle_cardinal.html (482757 bytes)
+FAIL https://hopalliance.com/products/cardinal-sl-hop-pellets-2024: 403 Client Error: Forbidden for url: https://hopalliance.com/products/cardinal-sl-hop-pellets-2024
+ok   https://charlesfaram.com/uk/hop-oracle/archer/ -> raw/pages/charlesfaram.com/uk_hop-oracle_archer.html (484698 bytes)
+ok   https://charlesfaram.com/hop-oracle/bouclier/ -> raw/pages/charlesfaram.com/hop-oracle_bouclier.html (428055 bytes)
+ok   https://charlesfaram.com/uk/hop-oracle/emperor/ -> raw/pages/charlesfaram.com/uk_hop-oracle_emperor.html (482913 bytes)
+ok   https://charlesfaram.com/uk/hop-oracle/epic-hops/ -> raw/pages/charlesfaram.com/uk_hop-oracle_epic-hops.html (481650 bytes)
+ok   https://charlesfaram.com/uk/hop-oracle/ernest/ -> raw/pages/charlesfaram.com/uk_hop-oracle_ernest.html (483634 bytes)
+FAIL https://hopalliance.com/products/ernest-hops-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/ernest-hops-2025
+ok   https://charlesfaram.com/hop-oracle/mystic/ -> raw/pages/charlesfaram.com/hop-oracle_mystic.html (428452 bytes)
+ok   https://charlesfaram.com/ca/hop-oracle/opus/ -> raw/pages/charlesfaram.com/ca_hop-oracle_opus.html (420133 bytes)
+ok   https://charlesfaram.com/ca/hop-oracle/pilot/ -> raw/pages/charlesfaram.com/ca_hop-oracle_pilot.html (418191 bytes)
+ok   https://charlesfaram.com/ca/hop-oracle/pioneer/ -> raw/pages/charlesfaram.com/ca_hop-oracle_pioneer.html (419872 bytes)
+ok   https://charlesfaram.com/hop-oracle/keyworths-early/ -> raw/pages/charlesfaram.com/hop-oracle_keyworths-early.html (425430 bytes)
+ok   https://charlesfaram.com/hop-oracle/keyworths-mid-season/ -> raw/pages/charlesfaram.com/hop-oracle_keyworths-mid-season.html (426378 bytes)
+ok   https://charlesfaram.com/hop-oracle/most/ -> raw/pages/charlesfaram.com/hop-oracle_most.html (427726 bytes)
+FAIL https://yakimavalleyhops.com/products/most-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/most-hops
+ok   https://charlesfaram.com/hop-oracle/junga/ -> raw/pages/charlesfaram.com/hop-oracle_junga.html (427838 bytes)
+ok   https://charlesfaram.com/eu/hop-oracle/pulawski/ -> raw/pages/charlesfaram.com/eu_hop-oracle_pulawski.html (435479 bytes)
+ok   https://charlesfaram.com/hop-oracle/krpan/ -> raw/pages/charlesfaram.com/hop-oracle_krpan.html (426145 bytes)
+ok   https://charlesfaram.com/uk/hop-oracle/styrian-dragon/ -> raw/pages/charlesfaram.com/uk_hop-oracle_styrian-dragon.html (484058 bytes)
+ok   https://charlesfaram.com/ca/hop-oracle/styrian-eureka/ -> raw/pages/charlesfaram.com/ca_hop-oracle_styrian-eureka.html (419691 bytes)
+ok   https://charlesfaram.com/int/hop-oracle/styrian-kolibri/ -> raw/pages/charlesfaram.com/int_hop-oracle_styrian-kolibri.html (419113 bytes)
+ok   https://charlesfaram.com/hop-oracle/fox/ -> raw/pages/charlesfaram.com/hop-oracle_fox.html (425022 bytes)
+ok   https://charlesfaram.com/hop-oracle/karma-hop-variety/ -> raw/pages/charlesfaram.com/hop-oracle_karma-hop-variety.html (418941 bytes)
+FAIL https://hopalliance.com/products/karma-hops-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/karma-hops-2025
+FAIL https://hopalliance.com/products/bullion-hops-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/bullion-hops-2025
+FAIL https://hopalliance.com/products/celeste-hops-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/celeste-hops-2025
+FAIL https://hopalliance.com/products/bergamot-mi-hop-pellets-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/bergamot-mi-hop-pellets-2025
+FAIL https://hopalliance.com/products/copper-mi-hop-pellets-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/copper-mi-hop-pellets-2025
+FAIL https://hopalliance.com/products/emerald-spire-mi-hop-pellets-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/emerald-spire-mi-hop-pellets-2025
+FAIL https://hopalliance.com/products/hydra-mi-hop-pellets-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/hydra-mi-hop-pellets-2025
+FAIL https://hopalliance.com/products/paradigm-mi-hop-pellets-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/paradigm-mi-hop-pellets-2025
+FAIL https://hopalliance.com/products/erebus-hop-pellets-2025: 403 Client Error: Forbidden for url: https://hopalliance.com/products/erebus-hop-pellets-2025
+FAIL https://yakimavalleyhops.com/products/southern-tropic-hops: 403 Client Error: Forbidden for url: https://yakimavalleyhops.com/products/southern-tropic-hops
+FAIL https://hopalliance.com/products/samsquanch-hop-pellets-exclusive: 403 Client Error: Forbidden for url: https://hopalliance.com/products/samsquanch-hop-pellets-exclusive
 
-139/237 saved
+136/237 saved

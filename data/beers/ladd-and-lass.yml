@@ -5,7 +5,7 @@ brewery:
   state: WA
   url: https://www.laddandlassbrewing.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-29'
+retrieved: '2026-12-31'
 beers:
   - slug: ish-fresh-hop-el-dorado-hazy-ipa
     name: (ish) Fresh Hop El Dorado Hazy IPA
@@ -73,7 +73,7 @@ beers:
     abv: 6.8
     hops_as_written: Fresh Mosaic from Sauve and Son Farms, Simcoe Cryo Fresh
     hops:
-      - { hop: mosaic, name: Mosaic, fresh: true, farm: Sauve & Son Farm, as_written: Fresh Mosaic from Sauve }
+      - { hop: mosaic, name: Mosaic, fresh: true, farm: Sauve, as_written: Fresh Mosaic from Sauve }
       - { hop: null, name: Son Farms, as_written: Son Farms }
       - { hop: simcoe, name: Simcoe, product: Cryo Fresh, fresh: true, as_written: Simcoe Cryo Fresh }
   - slug: fresh-hop-el-dorado-hazy-ipa

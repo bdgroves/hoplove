@@ -5,7 +5,7 @@ brewery:
   state: OR
   url: https://doublemountainbrewery.com/
 generated_by: tools/ingest/beers.py from the brewery's own beer pages -- do not edit by hand
-retrieved: '2026-12-29'
+retrieved: '2026-12-31'
 beers:
   - slug: centennial
     name: Centennial IPA
@@ -143,7 +143,7 @@ beers:
     abv: 4.7
     hops_as_written: Oregon Tettnang from Gosche Farms
     hops:
-      - { hop: tettnang, name: Tettnanger, farm: Goschie Farms, as_written: Tettnang }
+      - { hop: tettnang, name: Tettnanger, farm: Gosche Farms, as_written: Tettnang }
   - slug: peche-cuvee
     name: Pêche Cuvée
     url: https://doublemountainbrewery.com/beer/peche-cuvee/
