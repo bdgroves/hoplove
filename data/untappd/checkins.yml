@@ -1,5 +1,12 @@
 source: Untappd, via https://brooksgroves.com/beers.json (tools/ingest/untappd.py) -- do not edit by hand
 checkins:
+  - id: 1626406761
+    date: '2027-01-01'
+    beer: A Series of Tubes
+    brewery: Masthead Brewing Company
+    comment: Perfect beer on a perfect day!!  Let’s go 2027!!  💯🍺🤙
+    photo: https://images.untp.beer/crop?width=200&height=200&stripmeta=true&url=https://untappd.s3.amazonaws.com/photos/2027_01_01/baccb2936e94ff4c45090a5e4fe11df9_c_1626406761_raw.jpg
+    link: https://untappd.com/user/bdgroves/checkin/1626406761
   - id: 1625623836
     date: '2026-12-30'
     beer: Powder Tracks 2026
