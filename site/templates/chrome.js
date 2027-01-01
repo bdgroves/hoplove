@@ -61,7 +61,7 @@ export const THEME_TOGGLE = `<script>
 export const SITE_FOOTER = `<footer>
   <div class="footer-inner">
     <div>
-      <p class="footer-name">Brooks Groves</p>
+      <p class="footer-name"><a href="https://brooksgroves.com/">Brooks Groves</a></p>
       <p class="footer-tagline">&#127794; Made in the Pacific Northwest &middot; &#10084;&#65039; Born in <a href="https://en.wikipedia.org/wiki/Tuolumne_County,_California" target="_blank" rel="noopener">Tuolumne County, CA</a></p>
     </div>
 
@@ -109,7 +109,7 @@ export const SITE_FOOTER = `<footer>
     </div>
 
     <p class="footer-bottom">
-      <span>&copy; <span>2026</span><script>document.currentScript.previousElementSibling.textContent=new Date().getFullYear()</script> Brooks Groves &middot; Lakewood, WA &middot; <a href="https://brooksgroves.com/about.html">About</a> &middot; <a href="https://brooksgroves.com/tags.html">Tags</a></span>
+      <span>&copy; <span>2026</span><script>document.currentScript.previousElementSibling.textContent=new Date().getFullYear()</script> <a class="footer-home" href="https://brooksgroves.com/">Brooks Groves</a> &middot; Lakewood, WA &middot; <a href="https://brooksgroves.com/about.html">About</a> &middot; <a href="https://brooksgroves.com/tags.html">Tags</a></span>
       <a href="#top">&uarr; Back to top</a>
     </p>
   </div>
